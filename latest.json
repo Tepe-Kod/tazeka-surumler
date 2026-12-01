@@ -1,8 +1,8 @@
 {
-  "code": 481702,
-  "name": "01.12.2026 15:22",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-481702.apk",
-  "sha256": "a353ecbe0deb11d96295da9503cd498ca41d53da0c83e627fda689081e55cbef",
+  "code": 481752,
+  "name": "01.12.2026 16:12",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-481752.apk",
+  "sha256": "d36f1c7dbe1af5adc3261b8548331fc526e38a9af4b3ee21804d12fb25f43c0c",
   "size": 66187437,
-  "notes": "Google ile giriş (giriş ekranında 'Google ile devam et'; şifreli hesaba Hesabım'dan Google bağlanabilir). E-postayla yeni üyelikte e-posta doğrulama. İsteğe bağlı cep telefonu (kayıtta ve Hesabım'da). Ayarlar ve Uygulama sayfasında 'Görüş ve öneri gönder': öneri, hata ya da sorunuzu ekran görüntüsüyle geliştiriciye yazın, cevabı uygulamada görün."
+  "notes": "Hesabım açılınca ya da aşağı çekilince hesap yenilenir: e-postanızı doğruladıysanız 'doğrulandı' hemen görünür. Ana sayfadaki doğrulama hatırlatması da doğrulanınca kendiliğinden kalkar."
 }

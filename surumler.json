@@ -1,5 +1,10 @@
 [
   {
+    "code": 481752,
+    "name": "01.12.2026 16:12",
+    "notes": "Hesabım açılınca ya da aşağı çekilince hesap yenilenir: e-postanızı doğruladıysanız 'doğrulandı' hemen görünür. Ana sayfadaki doğrulama hatırlatması da doğrulanınca kendiliğinden kalkar."
+  },
+  {
     "code": 481702,
     "name": "01.12.2026 15:22",
     "notes": "Google ile giriş (giriş ekranında 'Google ile devam et'; şifreli hesaba Hesabım'dan Google bağlanabilir). E-postayla yeni üyelikte e-posta doğrulama. İsteğe bağlı cep telefonu (kayıtta ve Hesabım'da). Ayarlar ve Uygulama sayfasında 'Görüş ve öneri gönder': öneri, hata ya da sorunuzu ekran görüntüsüyle geliştiriciye yazın, cevabı uygulamada görün."
@@ -143,10 +148,5 @@
     "code": 469118,
     "name": "22.11.2026 21:38",
     "notes": "Yönetim ekranı ve kullanım istatistikleri."
-  },
-  {
-    "code": 469090,
-    "name": "22.11.2026 21:10",
-    "notes": "Hesap silme artık takılmadan tamamlanıyor."
   }
 ]
