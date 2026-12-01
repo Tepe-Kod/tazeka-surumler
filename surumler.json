@@ -1,5 +1,10 @@
 [
   {
+    "code": 481702,
+    "name": "01.12.2026 15:22",
+    "notes": "Google ile giriş (giriş ekranında 'Google ile devam et'; şifreli hesaba Hesabım'dan Google bağlanabilir). E-postayla yeni üyelikte e-posta doğrulama. İsteğe bağlı cep telefonu (kayıtta ve Hesabım'da). Ayarlar ve Uygulama sayfasında 'Görüş ve öneri gönder': öneri, hata ya da sorunuzu ekran görüntüsüyle geliştiriciye yazın, cevabı uygulamada görün."
+  },
+  {
     "code": 476936,
     "name": "28.11.2026 07:56",
     "notes": "Hızlı eklemede ve alışveriş listesinde ürün yazarken '🌐 İnternette bulunanlar': markalı ürünlerin tam adı ve görseli (Open Food Facts). Dokununca o adla ve görseliyle eklenir; alışveriş listesinden dolaba da görseliyle geçer."
@@ -143,10 +148,5 @@
     "code": 469090,
     "name": "22.11.2026 21:10",
     "notes": "Hesap silme artık takılmadan tamamlanıyor."
-  },
-  {
-    "code": 469066,
-    "name": "22.11.2026 20:46",
-    "notes": "Güncellemeler artık yalnızca TepeKod adresinden."
   }
 ]
