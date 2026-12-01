@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 28 Kasım 2026 (ürün adıyla arama eklendi)
+Son güncelleme: 1 Aralık 2026 (Google ile giriş, telefon, görüş ve öneri eklendi)
 
 TAZEKA, ailelerin mutfaklarındaki ürünleri birlikte takip etmesi için
 TepeKod tarafından geliştirilmiş bir uygulamadır. Bu sayfa hangi bilgilerin neden toplandığını
@@ -9,7 +9,19 @@ ve nasıl korunduğunu anlatır.
 ## Toplanan bilgiler
 
 - **Hesap bilgileri:** adınız ve e-posta adresiniz. Giriş yapmak ve evinizdeki
-  kişilere adınızı göstermek için kullanılır.
+  kişilere adınızı göstermek için kullanılır. E-postayla üye olurken adresinizi
+  doğrulamanız için Firebase size bir bağlantı gönderir. Google ile giriş
+  yaparsanız Google hesabınızın adı, e-posta adresi ve hesap kimliği giriş
+  için Firebase'e iletilir; Google şifreniz TAZEKA'ya ulaşmaz.
+- **Telefon numarası (isteğe bağlı):** kayıt olurken ya da Hesabım'dan
+  yazarsanız saklanır. Şu an doğrulanmaz ve hiçbir şey için kullanılmaz;
+  ileride hesap güvenliği (SMS ile doğrulama) için kullanılabilir. Yalnızca siz
+  ve uygulamanın yöneticisi (TepeKod) görebilir, ev üyeleri göremez. Hesabım'dan
+  istediğiniz zaman silebilirsiniz.
+- **Görüş ve öneri mesajları:** "Görüş ve öneri gönder" ekranından
+  yazdıklarınız ve eklediğiniz ekran görüntüsü; adınız, e-postanız, ev adınız
+  ve uygulama sürümüyle birlikte saklanır. Yalnızca siz ve TepeKod görür;
+  uygulamayı geliştirmek ve size cevap vermek için kullanılır.
 - **Mutfak bilgileri:** eklediğiniz ürünler, saklama yerleri, alışveriş
   listesi, yemek planı, işlem geçmişi ve ev üyeleri arasındaki bildirimler.
   Yalnızca aynı evin üyeleri görebilir.
@@ -43,7 +55,8 @@ ve nasıl korunduğunu anlatır.
 
 ## Kullanılan hizmetler
 
-- Google Firebase (giriş, veritabanı, yapay zekâ)
+- Google Firebase (giriş, e-posta doğrulama, veritabanı, yapay zekâ)
+- Google ile giriş (Google hesabıyla oturum açmayı seçerseniz)
 - Google Play Faturalandırma ve RevenueCat (Premium abonelik)
 - Open Food Facts (barkod ve ürün adıyla ürün bilgisi ve görseli)
 - Fiyat karşılaştırmada açtığınız siteler: Market Fiyatı (TÜBİTAK) ve mağaza
@@ -65,7 +78,8 @@ tek tek gösterilmez.
 
 Hesabınızı uygulamanın menüsündeki **Hesabımı sil** ile kendiniz
 silebilirsiniz: hesabınız ve tek üyesi olduğunuz evler bütün kayıtlarıyla
-silinir; başkalarıyla paylaştığınız evlerden çıkarsınız. Uygulamaya
+silinir; başkalarıyla paylaştığınız evlerden çıkarsınız. Telefon numaranız ve
+görüş mesajlarınız da silinir. Uygulamaya
 giremiyorsanız aşağıdaki adrese yazarak silme isteyebilirsiniz.
 
 ## İletişim
