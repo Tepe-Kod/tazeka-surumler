@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 2 Aralık 2026 (besin değerleri eklendi)
+Son güncelleme: 2 Aralık 2026 (besin değerleri, sağlık ve beslenme tercihleri eklendi)
 
 TAZEKA, ailelerin mutfaklarındaki ürünleri birlikte takip etmesi için
 TepeKod tarafından geliştirilmiş bir uygulamadır. Bu sayfa hangi bilgilerin neden toplandığını
@@ -44,6 +44,18 @@ ve nasıl korunduğunu anlatır.
   görebilir. Bu değerler kullanıcılar tarafından eklendiği ya da otomatik
   okunduğu için hatalı olabilir; yalnızca bilgi amaçlıdır, tıbbi ya da diyet
   tavsiyesi değildir. Kesin bilgi için ürün paketindeki etikete bakın.
+- **Sağlık ve beslenme tercihleri:** Ayarlar'da seçtiğiniz alerji, hastalık
+  ve diyet tercihleri (ör. çölyak, favizm, vegan, serbest yazdığınız bir
+  alerji) ve isteğe bağlı olarak kimin için olduğu evinizin kaydında saklanır.
+  Yalnızca evinizin üyeleri görür; başka kullanıcılara ve ortak besin
+  veritabanına gönderilmez. Bu tercihler, yemek önerisi ve haftalık menü
+  hazırlanırken Google'ın Gemini hizmetine kişi adı olmadan gönderilir.
+  "Dolabımı kontrol et" dediğinizde dolaptaki ve listedeki ürün adları
+  içeriklerinin tahmini için Gemini'ye gönderilir. Ürünlerin kalorisi ve
+  içeriği için barkod numaraları Open Food Facts'te aranır. Uyarılar paket
+  bilgisine, ürün adına ve yapay zekâ tahminine dayanır; eksik ya da hatalı
+  olabilir, tıbbi tavsiye değildir. Alerji ve hastalıklarda her zaman paketteki
+  içindekiler ve alerjen uyarısını kontrol edin.
 - **Ses:** sesle ekleme ve sesle yazma, telefonunuzun Google ses tanıma
   hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
 - **Kullanım bilgileri:** uygulamayı en son ne zaman açtığınız, telefonunuzdaki
