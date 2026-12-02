@@ -1,8 +1,8 @@
 {
-  "code": 483062,
-  "name": "02.12.2026 14:02",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-483062.apk",
-  "sha256": "1c122ed7c58bea7f9543dbf105cd6280543a47c065aa74f8b9520010251ff48e",
-  "size": 66580821,
-  "notes": "Yeni: Ayarlar → Sağlık ve beslenme. Çölyak, favizm, vegan, alerji gibi tercihleri seçin; uygun olmayan ürünler Dolabım ve alışveriş listesinde kırmızı işaretlenir, menü önerileri de buna uyar. Ürünlerde 🔥 kalori işareti var. Besin değerleri ürün panelinde artık büyük bir kart."
+  "code": 483106,
+  "name": "02.12.2026 14:46",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-483106.apk",
+  "sha256": "bad4ade89f94cf3c3c884bbc831633f2bf5daad2543fee903d21c9e3211e05e5",
+  "size": 66662865,
+  "notes": "Kalori işareti karelerin sol üstüne taşındı. Besin değerleri sayfası daha sade: açıklamalar doğrudan görünür, Nutri-Score ve kalori ölçek hâlinde. Yeni: değeri olmayan üründe 'Besin değerlerini bul' — arşivde ve internette arar. Dolabım menüsünde 'Eksik besin değerlerini bul'."
 }
