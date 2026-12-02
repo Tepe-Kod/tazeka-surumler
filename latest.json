@@ -1,8 +1,8 @@
 {
-  "code": 482775,
-  "name": "02.12.2026 09:15",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-482775.apk",
-  "sha256": "ac80770a85574b2b5446d1bafa6fd1c09f05a1c092bfc5eae6e3b8a42df3ba04",
-  "size": 66187437,
-  "notes": "Alışveriş listesinde ürüne dokununca, ürün dolapta varsa en üstte dolaptaki durumu çıkar: 'Dolapta bitti' ile tek dokunuşla bitti yapın ya da 'Ürünü aç' ile Dolabım'daki ürün panelini açın. Basılı tutunca açılan menüde de 'Dolaptaki ürünü aç' var."
+  "code": 482940,
+  "name": "02.12.2026 12:00",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-482940.apk",
+  "sha256": "ffb31f409d6dc42ccd94f33998df5964433093eb1042c9c2c000d1a5c24680cf",
+  "size": 66400429,
+  "notes": "Yeni: Ürün panelinde 🥗 Besin değerleri — enerji, şeker, yağ, tuz için trafik ışığı, Nutri-Score ve etiketler (dokununca ne anlama geldiği yazar). Değeri olmayan üründe paketteki etiketin fotoğrafını çekip okutabilir ya da elle girebilirsiniz; eklediğiniz değerlerden aynı ürünü ekleyen herkes faydalanır."
 }

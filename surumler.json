@@ -1,5 +1,10 @@
 [
   {
+    "code": 482940,
+    "name": "02.12.2026 12:00",
+    "notes": "Yeni: Ürün panelinde 🥗 Besin değerleri — enerji, şeker, yağ, tuz için trafik ışığı, Nutri-Score ve etiketler (dokununca ne anlama geldiği yazar). Değeri olmayan üründe paketteki etiketin fotoğrafını çekip okutabilir ya da elle girebilirsiniz; eklediğiniz değerlerden aynı ürünü ekleyen herkes faydalanır."
+  },
+  {
     "code": 482775,
     "name": "02.12.2026 09:15",
     "notes": "Alışveriş listesinde ürüne dokununca, ürün dolapta varsa en üstte dolaptaki durumu çıkar: 'Dolapta bitti' ile tek dokunuşla bitti yapın ya da 'Ürünü aç' ile Dolabım'daki ürün panelini açın. Basılı tutunca açılan menüde de 'Dolaptaki ürünü aç' var."
@@ -143,10 +148,5 @@
     "code": 469910,
     "name": "23.11.2026 10:50",
     "notes": "Widget düzeltildi, ana sayfa düğmeleri düzeldi, Yemek Öner yanında Ekmek düğmesi."
-  },
-  {
-    "code": 469877,
-    "name": "23.11.2026 10:17",
-    "notes": "Yeni widget'lar, ekmek göstergesi, yeni Hızlı Ekle/Çıkar, Hesabım, sade menü, ölçülü tarifler."
   }
 ]
