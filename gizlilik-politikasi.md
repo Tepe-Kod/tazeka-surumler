@@ -30,8 +30,9 @@ ve nasıl korunduğunu anlatır.
   (ör. tencere yemeği) fotoğrafın küçük bir kopyası ürün kaydıyla saklanır;
   ürünü çıkarırken kabı tanımak için kullanılır.
 - **Barkodlar ve ürün adları:** okutulan barkod numarası ve hızlı eklemede
-  ya da alışveriş listesinde yazdığınız ürün adı, ürünün tam adını ve
-  görselini bulmak için Open Food Facts veritabanında aranır. Bu aramaya
+  ya da alışveriş listesinde yazdığınız ürün adı, ürünün tam adını,
+  görselini ve ("Besin değerlerini bul" dediğinizde) besin değerlerini bulmak
+  için Open Food Facts veritabanında aranır. Bu aramaya
   adınız ve hesap bilgileriniz eklenmez.
 - **Besin değerleri:** bir ürünün besin değerlerini elle girdiğinizde ya da
   besin etiketinin fotoğrafını çektiğinizde, değerler (100 g'daki enerji,
