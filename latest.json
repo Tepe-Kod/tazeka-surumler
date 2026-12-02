@@ -1,8 +1,8 @@
 {
-  "code": 481752,
-  "name": "01.12.2026 16:12",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-481752.apk",
-  "sha256": "d36f1c7dbe1af5adc3261b8548331fc526e38a9af4b3ee21804d12fb25f43c0c",
+  "code": 482775,
+  "name": "02.12.2026 09:15",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-482775.apk",
+  "sha256": "ac80770a85574b2b5446d1bafa6fd1c09f05a1c092bfc5eae6e3b8a42df3ba04",
   "size": 66187437,
-  "notes": "Hesabım açılınca ya da aşağı çekilince hesap yenilenir: e-postanızı doğruladıysanız 'doğrulandı' hemen görünür. Ana sayfadaki doğrulama hatırlatması da doğrulanınca kendiliğinden kalkar."
+  "notes": "Alışveriş listesinde ürüne dokununca, ürün dolapta varsa en üstte dolaptaki durumu çıkar: 'Dolapta bitti' ile tek dokunuşla bitti yapın ya da 'Ürünü aç' ile Dolabım'daki ürün panelini açın. Basılı tutunca açılan menüde de 'Dolaptaki ürünü aç' var."
 }

@@ -1,5 +1,10 @@
 [
   {
+    "code": 482775,
+    "name": "02.12.2026 09:15",
+    "notes": "Alışveriş listesinde ürüne dokununca, ürün dolapta varsa en üstte dolaptaki durumu çıkar: 'Dolapta bitti' ile tek dokunuşla bitti yapın ya da 'Ürünü aç' ile Dolabım'daki ürün panelini açın. Basılı tutunca açılan menüde de 'Dolaptaki ürünü aç' var."
+  },
+  {
     "code": 481752,
     "name": "01.12.2026 16:12",
     "notes": "Hesabım açılınca ya da aşağı çekilince hesap yenilenir: e-postanızı doğruladıysanız 'doğrulandı' hemen görünür. Ana sayfadaki doğrulama hatırlatması da doğrulanınca kendiliğinden kalkar."
@@ -143,10 +148,5 @@
     "code": 469877,
     "name": "23.11.2026 10:17",
     "notes": "Yeni widget'lar, ekmek göstergesi, yeni Hızlı Ekle/Çıkar, Hesabım, sade menü, ölçülü tarifler."
-  },
-  {
-    "code": 469118,
-    "name": "22.11.2026 21:38",
-    "notes": "Yönetim ekranı ve kullanım istatistikleri."
   }
 ]
