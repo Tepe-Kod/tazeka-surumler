@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 1 Aralık 2026 (Google ile giriş, telefon, görüş ve öneri eklendi)
+Son güncelleme: 2 Aralık 2026 (besin değerleri eklendi)
 
 TAZEKA, ailelerin mutfaklarındaki ürünleri birlikte takip etmesi için
 TepeKod tarafından geliştirilmiş bir uygulamadır. Bu sayfa hangi bilgilerin neden toplandığını
@@ -33,6 +33,17 @@ ve nasıl korunduğunu anlatır.
   ya da alışveriş listesinde yazdığınız ürün adı, ürünün tam adını ve
   görselini bulmak için Open Food Facts veritabanında aranır. Bu aramaya
   adınız ve hesap bilgileriniz eklenmez.
+- **Besin değerleri:** bir ürünün besin değerlerini elle girdiğinizde ya da
+  besin etiketinin fotoğrafını çektiğinizde, değerler (100 g'daki enerji,
+  protein, yağ vb.), ürün adı, barkod ve etiket fotoğrafının küçük bir kopyası
+  TAZEKA'nın ortak besin veritabanına kaydedilir. Etiket fotoğrafı okunmak için
+  Google'ın Gemini hizmetine gönderilir. Aynı ürünü ekleyen diğer TAZEKA
+  kullanıcıları bu değerleri görür ve düzeltebilir; kaynak yalnızca "TAZEKA
+  kullanıcısı" olarak gösterilir, adınız ve e-postanız gösterilmez. Kötüye
+  kullanımı önlemek için kaydı kimin yazdığı tutulur ve yalnızca TepeKod
+  görebilir. Bu değerler kullanıcılar tarafından eklendiği ya da otomatik
+  okunduğu için hatalı olabilir; yalnızca bilgi amaçlıdır, tıbbi ya da diyet
+  tavsiyesi değildir. Kesin bilgi için ürün paketindeki etikete bakın.
 - **Ses:** sesle ekleme ve sesle yazma, telefonunuzun Google ses tanıma
   hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
 - **Kullanım bilgileri:** uygulamayı en son ne zaman açtığınız, telefonunuzdaki
@@ -58,7 +69,7 @@ ve nasıl korunduğunu anlatır.
 - Google Firebase (giriş, e-posta doğrulama, veritabanı, yapay zekâ)
 - Google ile giriş (Google hesabıyla oturum açmayı seçerseniz)
 - Google Play Faturalandırma ve RevenueCat (Premium abonelik)
-- Open Food Facts (barkod ve ürün adıyla ürün bilgisi ve görseli)
+- Open Food Facts (barkod ve ürün adıyla ürün bilgisi, görseli ve besin değerleri)
 - Fiyat karşılaştırmada açtığınız siteler: Market Fiyatı (TÜBİTAK) ve mağaza
   siteleri
 
