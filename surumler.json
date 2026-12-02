@@ -1,5 +1,10 @@
 [
   {
+    "code": 483062,
+    "name": "02.12.2026 14:02",
+    "notes": "Yeni: Ayarlar → Sağlık ve beslenme. Çölyak, favizm, vegan, alerji gibi tercihleri seçin; uygun olmayan ürünler Dolabım ve alışveriş listesinde kırmızı işaretlenir, menü önerileri de buna uyar. Ürünlerde 🔥 kalori işareti var. Besin değerleri ürün panelinde artık büyük bir kart."
+  },
+  {
     "code": 482940,
     "name": "02.12.2026 12:00",
     "notes": "Yeni: Ürün panelinde 🥗 Besin değerleri — enerji, şeker, yağ, tuz için trafik ışığı, Nutri-Score ve etiketler (dokununca ne anlama geldiği yazar). Değeri olmayan üründe paketteki etiketin fotoğrafını çekip okutabilir ya da elle girebilirsiniz; eklediğiniz değerlerden aynı ürünü ekleyen herkes faydalanır."
@@ -143,10 +148,5 @@
     "code": 469970,
     "name": "23.11.2026 11:50",
     "notes": "Ekmek paneli tüm ekmekleri gösterir; güncelleme arka planda iner; tarifler menüye eklenir; yapay zekâ beklerken ne yaptığı yazar."
-  },
-  {
-    "code": 469910,
-    "name": "23.11.2026 10:50",
-    "notes": "Widget düzeltildi, ana sayfa düğmeleri düzeldi, Yemek Öner yanında Ekmek düğmesi."
   }
 ]
