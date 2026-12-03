@@ -1,0 +1,127 @@
+# TAZEKA Privacy Policy
+
+Last updated: 3 December 2026
+
+[Türkçe sürüm](gizlilik-politikasi.md)
+
+TAZEKA is an app developed by TepeKod that helps families keep track of the
+products in their kitchen together. This page explains what information is
+collected, why, and how it is protected.
+
+## Information collected
+
+- **Account information:** your name and email address. Used to sign in and to
+  show your name to the people in your home. When you sign up with email,
+  Firebase sends you a link to verify your address. If you sign in with Google,
+  your Google account's name, email address and account ID are passed to
+  Firebase for sign-in; your Google password never reaches TAZEKA.
+- **Phone number (optional):** stored if you enter it when signing up or in My
+  Account. It is currently not verified and not used for anything; it may be
+  used for account security (SMS verification) in the future. Only you and the
+  app's administrator (TepeKod) can see it; home members can't. You can delete
+  it at any time in My Account.
+- **Feedback messages:** what you write on the "Send feedback" screen and any
+  screenshot you attach, stored with your name, email, home name and app
+  version. Only you and TepeKod see them; they are used to improve the app and
+  to reply to you.
+- **Kitchen information:** the products you add, storage places, shopping
+  list, meal plan, activity history and notifications between home members.
+  Only members of the same home can see them.
+- **Photos:** photos you take to recognise products are sent to Google's Gemini
+  service (Firebase AI Logic) for recognition. For some products (e.g. a pot
+  dish) a small copy of the photo is stored with the item to recognise the
+  container when it is removed.
+- **Barcodes and product names:** scanned barcode numbers and product names
+  you type in quick add or on the shopping list are searched in the Open Food
+  Facts database to find the product's full name, image and (when you tap
+  "Find nutrition facts") nutrition facts. Your name and account information
+  are not included in these searches.
+- **Nutrition facts:** when you enter a product's nutrition facts manually or
+  photograph its nutrition label, the values (energy, protein, fat etc. per
+  100 g), the product name, the barcode and a small copy of the label photo are
+  saved to TAZEKA's shared nutrition database. The label photo is sent to
+  Google's Gemini service to be read. Other TAZEKA users who add the same
+  product see and can correct these values; the source is shown only as
+  "TAZEKA user", never your name or email. To prevent abuse, who wrote the
+  record is kept and only TepeKod can see it. Because these values are added
+  by users or read automatically they may be wrong; they are for information
+  only and are not medical or dietary advice. Check the package label for
+  accurate information.
+- **Health and nutrition preferences:** the allergy, illness and diet
+  preferences you select in Settings (e.g. coeliac disease, favism, vegan, an
+  allergy you type) and, optionally, whom they are for are stored in your
+  home's record. Only your home's members see them; they are not sent to other
+  users or to the shared nutrition database. These preferences are sent to
+  Google's Gemini service without people's names when meal suggestions and the
+  weekly menu are prepared. When you tap "Check my pantry", the names of the
+  products in your pantry and list are sent to Gemini to estimate their
+  ingredients. Barcode numbers are searched in Open Food Facts for calories and
+  ingredients. Warnings are based on package information, product names and AI
+  estimates; they may be incomplete or wrong and are not medical advice. With
+  allergies and illnesses always check the ingredients and allergen warning on
+  the package.
+- **Location (optional):** when you tap "Update my location" in the Stores
+  settings, an approximate (coarse) location is taken once from your phone and
+  turned into country, province and district names by the phone's address
+  service. Only these names are stored on your phone; coordinates are not
+  stored or sent to a server, and your location is never tracked in the
+  background. The store list is shown for this region. If you don't allow it,
+  you can choose the country manually.
+- **Language preference:** the app language you choose (Turkish or English) is
+  stored on your phone and in your account record. AI answers are requested in
+  this language.
+- **Voice:** voice add and dictation are converted to text by your phone's
+  Google speech recognition service. TAZEKA does not store audio.
+- **Usage information:** when you last opened the app, the TAZEKA version on
+  your phone and use of AI features (which feature, how long it took, whether
+  it succeeded). Photos, product names and text you write are not included in
+  these records. Only TepeKod sees them, to monitor that the app works
+  properly, find bugs and control costs. If you delete your account, these
+  records remain as statistics without your name and email.
+- **Price comparison:** when you tap the 💰 button on the shopping list, the
+  product name is searched on the site you choose (Market Fiyatı or store
+  websites) in the in-app browser. Only the product name goes to these sites;
+  your name, email and kitchen information are not sent. While browsing those
+  sites, their own privacy policies apply.
+- **Subscription information:** if you buy Premium, payment is made through
+  Google Play; your card details never reach TAZEKA or TepeKod. To verify that
+  the subscription is valid, the purchase record (which pack, start and end
+  date) is kept with your account ID at the RevenueCat service. In the homes
+  covered by the subscription, the subscriber's name, pack and end date are
+  visible. Homes' trial period and weekly AI use count are also recorded.
+
+## Services used
+
+- Google Firebase (sign-in, email verification, database, AI)
+- Sign in with Google (if you choose to sign in with a Google account)
+- Google Play Billing and RevenueCat (Premium subscription)
+- Open Food Facts (product information, images and nutrition facts by barcode
+  and product name)
+- Sites you open in price comparison: Market Fiyatı (TÜBİTAK) and store
+  websites, depending on your region
+- The phone's location and address service (only when you tap "Update my
+  location")
+
+## Sharing
+
+Your information is not sold and not used for advertising. It is not shared
+with third parties other than the service providers above.
+
+## Security
+
+Data is encrypted in transit. Only the members of a home can access that
+home's information. For administration, TepeKod can see the user list, homes'
+names, members and number of products; the products in your pantry are not
+shown one by one on the admin screen.
+
+## Deleting your data
+
+You can delete your account yourself with **Delete my account** in the app's
+menu: your account and the homes where you are the only member are deleted
+with all their records; you leave homes you share with others. Your phone
+number and feedback messages are deleted too. If you can't access the app, you
+can request deletion by writing to the address below.
+
+## Contact
+
+TepeKod · tepekod@gmail.com

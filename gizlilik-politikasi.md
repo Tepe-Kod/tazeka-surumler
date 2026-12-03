@@ -1,6 +1,8 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 2 Aralık 2026 (besin değerleri, sağlık ve beslenme tercihleri eklendi)
+Son güncelleme: 3 Aralık 2026 (konum, dil ve İngilizce sürüm eklendi)
+
+[English version](privacy-policy.md)
 
 TAZEKA, ailelerin mutfaklarındaki ürünleri birlikte takip etmesi için
 TepeKod tarafından geliştirilmiş bir uygulamadır. Bu sayfa hangi bilgilerin neden toplandığını
@@ -57,6 +59,15 @@ ve nasıl korunduğunu anlatır.
   bilgisine, ürün adına ve yapay zekâ tahminine dayanır; eksik ya da hatalı
   olabilir, tıbbi tavsiye değildir. Alerji ve hastalıklarda her zaman paketteki
   içindekiler ve alerjen uyarısını kontrol edin.
+- **Konum (isteğe bağlı):** Mağazalar ayarındaki "Konumumu güncelle"
+  düğmesine bastığınızda telefonunuzdan bir kez yaklaşık (kaba) konum alınır ve
+  telefonun adres hizmetiyle ülke, il ve ilçe adına çevrilir. Yalnızca bu adlar
+  telefonunuzda saklanır; koordinat saklanmaz, sunucuya gönderilmez ve arka
+  planda konum takip edilmez. Market listesi bu bölgeye göre gösterilir. İzin
+  vermezseniz ülkeyi elle seçebilirsiniz.
+- **Dil tercihi:** seçtiğiniz uygulama dili (Türkçe ya da İngilizce)
+  telefonunuzda ve hesap kaydınızda saklanır. Yapay zekâ cevapları bu dilde
+  istenir.
 - **Ses:** sesle ekleme ve sesle yazma, telefonunuzun Google ses tanıma
   hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
 - **Kullanım bilgileri:** uygulamayı en son ne zaman açtığınız, telefonunuzdaki
@@ -83,8 +94,9 @@ ve nasıl korunduğunu anlatır.
 - Google ile giriş (Google hesabıyla oturum açmayı seçerseniz)
 - Google Play Faturalandırma ve RevenueCat (Premium abonelik)
 - Open Food Facts (barkod ve ürün adıyla ürün bilgisi, görseli ve besin değerleri)
-- Fiyat karşılaştırmada açtığınız siteler: Market Fiyatı (TÜBİTAK) ve mağaza
-  siteleri
+- Fiyat karşılaştırmada açtığınız siteler: bölgenize göre Market Fiyatı
+  (TÜBİTAK) ve mağaza siteleri
+- Telefonun konum ve adres hizmeti (yalnızca "Konumumu güncelle" dediğinizde)
 
 ## Paylaşım
 
