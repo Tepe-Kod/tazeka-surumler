@@ -1,8 +1,8 @@
 {
-  "code": 483106,
-  "name": "02.12.2026 14:46",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-483106.apk",
-  "sha256": "bad4ade89f94cf3c3c884bbc831633f2bf5daad2543fee903d21c9e3211e05e5",
-  "size": 66662865,
-  "notes": "Kalori işareti karelerin sol üstüne taşındı. Besin değerleri sayfası daha sade: açıklamalar doğrudan görünür, Nutri-Score ve kalori ölçek hâlinde. Yeni: değeri olmayan üründe 'Besin değerlerini bul' — arşivde ve internette arar. Dolabım menüsünde 'Eksik besin değerlerini bul'."
+  "code": 484539,
+  "name": "03.12.2026 14:39",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-484539.apk",
+  "sha256": "1eb6a7b23229fdb368f22321a69b2b5ae5820f2d9f1f4f929b1660926014ea67",
+  "size": 66826705,
+  "notes": "Haftalık menü yenilendi: yemekler tek tek görünür, her birinin 1 kişilik kalorisi ve günlük toplam yazar. Yemeğe dokununca tarifi açılır: malzemeler (evde var/yok), eksikleri listeye ekleme ve yapılışı. Yemek önerilerinde de porsiyon kalorisi var."
 }

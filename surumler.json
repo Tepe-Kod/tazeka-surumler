@@ -1,5 +1,10 @@
 [
   {
+    "code": 484539,
+    "name": "03.12.2026 14:39",
+    "notes": "Haftalık menü yenilendi: yemekler tek tek görünür, her birinin 1 kişilik kalorisi ve günlük toplam yazar. Yemeğe dokununca tarifi açılır: malzemeler (evde var/yok), eksikleri listeye ekleme ve yapılışı. Yemek önerilerinde de porsiyon kalorisi var."
+  },
+  {
     "code": 483106,
     "name": "02.12.2026 14:46",
     "notes": "Kalori işareti karelerin sol üstüne taşındı. Besin değerleri sayfası daha sade: açıklamalar doğrudan görünür, Nutri-Score ve kalori ölçek hâlinde. Yeni: değeri olmayan üründe 'Besin değerlerini bul' — arşivde ve internette arar. Dolabım menüsünde 'Eksik besin değerlerini bul'."
@@ -143,10 +148,5 @@
     "code": 470638,
     "name": "23.11.2026 22:58",
     "notes": "Haftalık menü hazırlama: kalori, diyetler, kişiye özel diyet menüsü, alışkanlıklar ve haftanın eksikleri."
-  },
-  {
-    "code": 469989,
-    "name": "23.11.2026 12:09",
-    "notes": "Dolapta 'Yeni' işareti; yemek önerisinde 'Başka öner'."
   }
 ]
