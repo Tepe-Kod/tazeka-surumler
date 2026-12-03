@@ -1,5 +1,11 @@
 [
   {
+    "code": 485136,
+    "name": "04.12.2026 00:36",
+    "notes": "Yeni: Ayarlar → 🌐 Dil / Language ile Türkçe ya da İngilizce. Marketler bulunduğunuz ülkeye göre gelir (📍 Konumumu güncelle); ⭐ ile varsayılan market en başta, sürükleyerek sıralama. Fiyat karşılaştırma ekranı yenilendi. Tarifler artık hep Türkçe.",
+    "notes_en": "New: Settings → 🌐 Language: Turkish or English. Stores follow the country you're in (📍 Update my location); ⭐ puts your default store first, drag to reorder. The price comparison screen is refreshed. Recipes always come in your language."
+  },
+  {
     "code": 484539,
     "name": "03.12.2026 14:39",
     "notes": "Haftalık menü yenilendi: yemekler tek tek görünür, her birinin 1 kişilik kalorisi ve günlük toplam yazar. Yemeğe dokununca tarifi açılır: malzemeler (evde var/yok), eksikleri listeye ekleme ve yapılışı. Yemek önerilerinde de porsiyon kalorisi var."
@@ -143,10 +149,5 @@
     "code": 471506,
     "name": "24.11.2026 13:26",
     "notes": "Premium üyelik: 7 gün ücretsiz deneme, sonra haftada 5 yapay zekâ hakkı. Hesabım > Premium. Haftalık menü düzeltildi."
-  },
-  {
-    "code": 470638,
-    "name": "23.11.2026 22:58",
-    "notes": "Haftalık menü hazırlama: kalori, diyetler, kişiye özel diyet menüsü, alışkanlıklar ve haftanın eksikleri."
   }
 ]
