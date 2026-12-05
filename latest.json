@@ -1,9 +1,9 @@
 {
-  "code": 487447,
-  "name": "05.12.2026 15:07",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487447.apk",
-  "sha256": "fd40e1f8fae8d3711fed97fae78aaf8366bac19ef87490d9fa133cfb059e5731",
-  "size": 67384076,
-  "notes": "Güncellemeden sonra 'Yenilikler' kartı. Fiyat ekranında market oturumu bilgisi ve 'Market oturumlarını kapat'.",
-  "notes_en": "'What's new' card after an update. Store session info and 'Sign out of stores' on the price screen."
+  "code": 487516,
+  "name": "05.12.2026 16:16",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487516.apk",
+  "sha256": "5866f45fc1fd7f29bfcac45355368f5cf264bb408804bdbfbb74e043c9722be7",
+  "size": 67332922,
+  "notes": "Yönetim bölümü ayrı bir uygulamaya taşındı; aile uygulaması daha sade ve güvenli.",
+  "notes_en": "Admin tools moved to a separate app; the family app is simpler and more secure."
 }

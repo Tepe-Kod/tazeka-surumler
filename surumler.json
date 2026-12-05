@@ -1,5 +1,11 @@
 [
   {
+    "code": 487516,
+    "name": "05.12.2026 16:16",
+    "notes": "Yönetim bölümü ayrı bir uygulamaya taşındı; aile uygulaması daha sade ve güvenli.",
+    "notes_en": "Admin tools moved to a separate app; the family app is simpler and more secure."
+  },
+  {
     "code": 487447,
     "name": "05.12.2026 15:07",
     "notes": "Güncellemeden sonra 'Yenilikler' kartı. Fiyat ekranında market oturumu bilgisi ve 'Market oturumlarını kapat'.",
@@ -145,10 +151,5 @@
     "code": 471649,
     "name": "24.11.2026 15:49",
     "notes": "Haftalık menü düzeltildi: diyet seçmeden de hazırlanır, daha hızlı, hata olursa nedeni yazar."
-  },
-  {
-    "code": 471527,
-    "name": "24.11.2026 13:47",
-    "notes": "Premium ekranının görünümü düzeltildi."
   }
 ]
