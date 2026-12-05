@@ -1,9 +1,9 @@
 {
-  "code": 485136,
-  "name": "04.12.2026 00:36",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-485136.apk",
-  "sha256": "16d0d1bc0e4b4299f218ef4475267f18055b3df43d96a8219e38e707f5a10e55",
-  "size": 67367692,
-  "notes": "Yeni: Ayarlar → 🌐 Dil / Language ile Türkçe ya da İngilizce. Marketler bulunduğunuz ülkeye göre gelir (📍 Konumumu güncelle); ⭐ ile varsayılan market en başta, sürükleyerek sıralama. Fiyat karşılaştırma ekranı yenilendi. Tarifler artık hep Türkçe.",
-  "notes_en": "New: Settings → 🌐 Language: Turkish or English. Stores follow the country you're in (📍 Update my location); ⭐ puts your default store first, drag to reorder. The price comparison screen is refreshed. Recipes always come in your language."
+  "code": 487447,
+  "name": "05.12.2026 15:07",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487447.apk",
+  "sha256": "fd40e1f8fae8d3711fed97fae78aaf8366bac19ef87490d9fa133cfb059e5731",
+  "size": 67384076,
+  "notes": "Güncellemeden sonra 'Yenilikler' kartı. Fiyat ekranında market oturumu bilgisi ve 'Market oturumlarını kapat'.",
+  "notes_en": "'What's new' card after an update. Store session info and 'Sign out of stores' on the price screen."
 }

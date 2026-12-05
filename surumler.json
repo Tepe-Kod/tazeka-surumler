@@ -1,5 +1,11 @@
 [
   {
+    "code": 487447,
+    "name": "05.12.2026 15:07",
+    "notes": "Güncellemeden sonra 'Yenilikler' kartı. Fiyat ekranında market oturumu bilgisi ve 'Market oturumlarını kapat'.",
+    "notes_en": "'What's new' card after an update. Store session info and 'Sign out of stores' on the price screen."
+  },
+  {
     "code": 485136,
     "name": "04.12.2026 00:36",
     "notes": "Yeni: Ayarlar → 🌐 Dil / Language ile Türkçe ya da İngilizce. Marketler bulunduğunuz ülkeye göre gelir (📍 Konumumu güncelle); ⭐ ile varsayılan market en başta, sürükleyerek sıralama. Fiyat karşılaştırma ekranı yenilendi. Tarifler artık hep Türkçe.",
@@ -144,10 +150,5 @@
     "code": 471527,
     "name": "24.11.2026 13:47",
     "notes": "Premium ekranının görünümü düzeltildi."
-  },
-  {
-    "code": 471506,
-    "name": "24.11.2026 13:26",
-    "notes": "Premium üyelik: 7 gün ücretsiz deneme, sonra haftada 5 yapay zekâ hakkı. Hesabım > Premium. Haftalık menü düzeltildi."
   }
 ]
