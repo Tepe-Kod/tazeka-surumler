@@ -121,7 +121,8 @@ with third parties other than the service providers above.
 
 Data is encrypted in transit. Only the members of a home can access that
 home's information. For administration, TepeKod can see the user list, homes'
-names, members and number of products; the products in your pantry are not
+names, members, number of products and family points (points, level,
+action counts, stars); the products in your pantry are not
 shown one by one on the admin screen.
 
 ## Deleting your data

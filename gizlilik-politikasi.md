@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 6 Aralık 2026 (aile içi puan sistemi eklendi)
+Son güncelleme: 6 Aralık 2026 (puanlar yönetim ekranında)
 
 [English version](privacy-policy.md)
 
@@ -117,7 +117,7 @@ sağlayıcılar dışında üçüncü kişilerle paylaşılmaz.
 
 Veriler aktarım sırasında şifrelenir. Bir evin bilgilerine yalnızca o evin
 üyeleri erişebilir. TepeKod yönetim amacıyla kullanıcı listesini, evlerin adını,
-üyelerini ve ürün sayısını görebilir; yönetim ekranında dolabınızdaki ürünler
+üyelerini, ürün sayısını ve aile puanlarını (puan, seviye, işlem sayıları, yıldızlar) görebilir; yönetim ekranında dolabınızdaki ürünler
 tek tek gösterilmez.
 
 ## Verilerin silinmesi
