@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 3 Aralık 2026 (konum, dil ve İngilizce sürüm eklendi)
+Son güncelleme: 5 Aralık 2026 (fiyat sitelerinde market oturumu eklendi)
 
 [English version](privacy-policy.md)
 
@@ -80,6 +80,11 @@ ve nasıl korunduğunu anlatır.
   ürünün adı, seçtiğiniz sitede (Market Fiyatı ya da mağaza siteleri) uygulamanın içindeki tarayıcıda aranır. Bu sitelere yalnızca
   ürün adı gider; adınız, e-postanız ve mutfak bilgileriniz gönderilmez.
   Sitelerde gezinirken o sitelerin kendi gizlilik politikaları geçerlidir.
+  Bu sitelere uygulamanın içinden giriş yapabilirsiniz: şifreniz TAZEKA'da
+  saklanmaz ve TepeKod'a gönderilmez, doğrudan ilgili siteye gider. Oturumu
+  sürdürmek için sitelerin çerezleri yalnızca telefonunuzda kalır; fiyat
+  ekranındaki "Market oturumlarını kapat" ile bunları istediğiniz zaman
+  silebilirsiniz.
 - **Abonelik bilgileri:** Premium satın alırsanız ödeme Google Play
   üzerinden yapılır; kart bilgileriniz TAZEKA'ya ya da TepeKod'a ulaşmaz.
   Aboneliğin geçerli olup olmadığını doğrulamak için satın alma kaydı

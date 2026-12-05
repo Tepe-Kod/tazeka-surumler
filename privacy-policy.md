@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 3 December 2026
+Last updated: 5 December 2026
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -83,6 +83,10 @@ collected, why, and how it is protected.
   websites) in the in-app browser. Only the product name goes to these sites;
   your name, email and kitchen information are not sent. While browsing those
   sites, their own privacy policies apply.
+  You can sign in to these sites inside the app: your password is not stored
+  by TAZEKA and is not sent to TepeKod; it goes straight to that site. To keep
+  you signed in, the sites' cookies stay only on your phone; you can delete
+  them at any time with "Sign out of stores" on the price screen.
 - **Subscription information:** if you buy Premium, payment is made through
   Google Play; your card details never reach TAZEKA or TepeKod. To verify that
   the subscription is valid, the purchase record (which pack, start and end
