@@ -1,9 +1,9 @@
 {
-  "code": 487516,
-  "name": "05.12.2026 16:16",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487516.apk",
-  "sha256": "5866f45fc1fd7f29bfcac45355368f5cf264bb408804bdbfbb74e043c9722be7",
-  "size": 67332922,
-  "notes": "Yönetim bölümü ayrı bir uygulamaya taşındı; aile uygulaması daha sade ve güvenli.",
-  "notes_en": "Admin tools moved to a separate app; the family app is simpler and more secure."
+  "code": 487566,
+  "name": "05.12.2026 17:06",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487566.apk",
+  "sha256": "a0822109d7b2a55fb5ddd82cd24e18e33e5135793335c8affdafec6711807bce",
+  "size": 68578258,
+  "notes": "Avatar: Hesabım'dan kendinize bir portre seçin; üyelerde, notlarda ve geçmişte görünür.",
+  "notes_en": "Avatars: pick a portrait in My account; it shows in members, notes and history."
 }

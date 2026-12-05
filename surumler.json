@@ -1,5 +1,11 @@
 [
   {
+    "code": 487566,
+    "name": "05.12.2026 17:06",
+    "notes": "Avatar: Hesabım'dan kendinize bir portre seçin; üyelerde, notlarda ve geçmişte görünür.",
+    "notes_en": "Avatars: pick a portrait in My account; it shows in members, notes and history."
+  },
+  {
     "code": 487516,
     "name": "05.12.2026 16:16",
     "notes": "Yönetim bölümü ayrı bir uygulamaya taşındı; aile uygulaması daha sade ve güvenli.",
@@ -146,10 +152,5 @@
     "code": 472069,
     "name": "24.11.2026 22:49",
     "notes": "Haftalık listede diyet yemekleri düzenlenebilir. Yeni: Eksikleri bul, alışveriş listesine ekle."
-  },
-  {
-    "code": 471649,
-    "name": "24.11.2026 15:49",
-    "notes": "Haftalık menü düzeltildi: diyet seçmeden de hazırlanır, daha hızlı, hata olursa nedeni yazar."
   }
 ]
