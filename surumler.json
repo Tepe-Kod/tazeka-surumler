@@ -1,5 +1,11 @@
 [
   {
+    "code": 487750,
+    "name": "05.12.2026 20:10",
+    "notes": "Aile içi puan sistemi: puanlar, seviyeler, haftalık/aylık/yıllık yıldızlar, rozetler, ortak aile hedefi, aile ödülleri (Evim → Aile Puanları).",
+    "notes_en": "Family points: points, levels, weekly/monthly/yearly stars, badges, a shared family goal and family rewards (My home → Family Points)."
+  },
+  {
     "code": 487566,
     "name": "05.12.2026 17:06",
     "notes": "Avatar: Hesabım'dan kendinize bir portre seçin; üyelerde, notlarda ve geçmişte görünür.",
@@ -147,10 +153,5 @@
     "code": 472749,
     "name": "25.11.2026 10:09",
     "notes": "Yeni: Ev notları (ana sayfada Notlar). Yemek yazma paneli yenilendi: Fikir ver, diyetine göre öner."
-  },
-  {
-    "code": 472069,
-    "name": "24.11.2026 22:49",
-    "notes": "Haftalık listede diyet yemekleri düzenlenebilir. Yeni: Eksikleri bul, alışveriş listesine ekle."
   }
 ]
