@@ -1,5 +1,11 @@
 [
   {
+    "code": 487902,
+    "name": "05.12.2026 22:42",
+    "notes": "Ev sahibi her üye için yapay zekâ özelliklerini açıp kapatabilir (Evim → Aile ve davet kodu → üyeye dokun). Ödüllere süre, kişi sınırı ve Verildi işareti.",
+    "notes_en": "The home owner can turn AI features on or off per member (My home → Family and invite code → tap a member). Rewards get a time limit, a winner limit and a Given mark."
+  },
+  {
     "code": 487853,
     "name": "05.12.2026 21:53",
     "notes": "Aile Puanları yenilendi: seviye halkası, simgeli açıklamalar, seviye yolu, rozetler. Puan ve kutlama sesleri. Başkası sildiğinde puan düşer.",
@@ -150,10 +156,5 @@
     "code": 472884,
     "name": "25.11.2026 12:24",
     "notes": "Alışveriş listesi ve notlar: küçültünce kare kare, büyütünce satır satır (Dolabım gibi)."
-  },
-  {
-    "code": 472846,
-    "name": "25.11.2026 11:46",
-    "notes": "Menü > Uygulama: son 5 sürümün yenilikleri görünüyor."
   }
 ]
