@@ -25,8 +25,9 @@ collected, why, and how it is protected.
   version. Only you and TepeKod see them; they are used to improve the app and
   to reply to you.
 - **Kitchen information:** the products you add, storage places, shopping
-  list, meal plan, activity history and notifications between home members.
-  Only members of the same home can see them.
+  list, meal plan, activity history, notifications between home members and
+  the avatar you pick in My account (the number of one of the app's built-in
+  pictures; not a photo). Only members of the same home can see them.
 - **Photos:** photos you take to recognise products are sent to Google's Gemini
   service (Firebase AI Logic) for recognition. For some products (e.g. a pot
   dish) a small copy of the photo is stored with the item to recognise the

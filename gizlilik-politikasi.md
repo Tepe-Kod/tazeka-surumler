@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 5 Aralık 2026 (fiyat sitelerinde market oturumu eklendi)
+Son güncelleme: 5 Aralık 2026 (avatar seçimi eklendi)
 
 [English version](privacy-policy.md)
 
@@ -25,8 +25,9 @@ ve nasıl korunduğunu anlatır.
   ve uygulama sürümüyle birlikte saklanır. Yalnızca siz ve TepeKod görür;
   uygulamayı geliştirmek ve size cevap vermek için kullanılır.
 - **Mutfak bilgileri:** eklediğiniz ürünler, saklama yerleri, alışveriş
-  listesi, yemek planı, işlem geçmişi ve ev üyeleri arasındaki bildirimler.
-  Yalnızca aynı evin üyeleri görebilir.
+  listesi, yemek planı, işlem geçmişi, ev üyeleri arasındaki bildirimler ve
+  Hesabım'da seçtiğiniz avatar (uygulamadaki hazır resimlerden birinin
+  numarası; fotoğraf değildir). Yalnızca aynı evin üyeleri görebilir.
 - **Fotoğraflar:** ürün tanımak için çektiğiniz fotoğraflar tanıma amacıyla
   Google'ın Gemini hizmetine (Firebase AI Logic) gönderilir. Bazı ürünlerde
   (ör. tencere yemeği) fotoğrafın küçük bir kopyası ürün kaydıyla saklanır;
