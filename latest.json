@@ -1,9 +1,9 @@
 {
-  "code": 487817,
-  "name": "05.12.2026 21:17",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487817.apk",
-  "sha256": "bb9038fadf8373190d562050fa049c393648ce03a4c70591dcddeb60e233758b",
-  "size": 68922434,
-  "notes": "Aile Puanları: üyeye dokununca son 7 günün puan özeti; sayfanın altı artık görünüyor.",
-  "notes_en": "Family Points: tap a member to see their last 7 days; the bottom of the page is no longer hidden."
+  "code": 487853,
+  "name": "05.12.2026 21:53",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487853.apk",
+  "sha256": "e303d51bf654c816b984fe9d119e2857cf186f255a5b843acad46182fee491ff",
+  "size": 68955202,
+  "notes": "Aile Puanları yenilendi: seviye halkası, simgeli açıklamalar, seviye yolu, rozetler. Puan ve kutlama sesleri. Başkası sildiğinde puan düşer.",
+  "notes_en": "Family Points redesigned: level ring, visual guide, level road, badges. Point and celebration sounds. Points drop when someone else deletes your item."
 }

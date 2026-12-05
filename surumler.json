@@ -1,5 +1,11 @@
 [
   {
+    "code": 487853,
+    "name": "05.12.2026 21:53",
+    "notes": "Aile Puanları yenilendi: seviye halkası, simgeli açıklamalar, seviye yolu, rozetler. Puan ve kutlama sesleri. Başkası sildiğinde puan düşer.",
+    "notes_en": "Family Points redesigned: level ring, visual guide, level road, badges. Point and celebration sounds. Points drop when someone else deletes your item."
+  },
+  {
     "code": 487817,
     "name": "05.12.2026 21:17",
     "notes": "Aile Puanları: üyeye dokununca son 7 günün puan özeti; sayfanın altı artık görünüyor.",
@@ -149,10 +155,5 @@
     "code": 472846,
     "name": "25.11.2026 11:46",
     "notes": "Menü > Uygulama: son 5 sürümün yenilikleri görünüyor."
-  },
-  {
-    "code": 472788,
-    "name": "25.11.2026 10:48",
-    "notes": "Ana sayfa yeni düzen: Alışveriş ve Notlar yan yana. Notlarda bildir, arama ve büyütme. Güncelleme olunca köşede etiket."
   }
 ]
