@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 5 Aralık 2026 (avatar seçimi eklendi)
+Son güncelleme: 6 Aralık 2026 (aile içi puan sistemi eklendi)
 
 [English version](privacy-policy.md)
 
@@ -28,6 +28,10 @@ ve nasıl korunduğunu anlatır.
   listesi, yemek planı, işlem geçmişi, ev üyeleri arasındaki bildirimler ve
   Hesabım'da seçtiğiniz avatar (uygulamadaki hazır resimlerden birinin
   numarası; fotoğraf değildir). Yalnızca aynı evin üyeleri görebilir.
+- **Aile puanları:** puan sistemi açıksa uygulamada yaptığınız işlemlerin
+  sayıları (ör. bugün kaç ürün eklediğiniz), puanınız, seviyeniz, rozetleriniz
+  ve evin yıldızları evinizin kaydında tutulur. Yalnızca aynı evin üyeleri
+  görür; ürün adları bu kayda girmez. Ev sahibi puan sistemini kapatabilir.
 - **Fotoğraflar:** ürün tanımak için çektiğiniz fotoğraflar tanıma amacıyla
   Google'ın Gemini hizmetine (Firebase AI Logic) gönderilir. Bazı ürünlerde
   (ör. tencere yemeği) fotoğrafın küçük bir kopyası ürün kaydıyla saklanır;

@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 5 December 2026
+Last updated: 6 December 2026
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -28,6 +28,11 @@ collected, why, and how it is protected.
   list, meal plan, activity history, notifications between home members and
   the avatar you pick in My account (the number of one of the app's built-in
   pictures; not a photo). Only members of the same home can see them.
+- **Family points:** if the points system is on, counts of what you do in the
+  app (e.g. how many items you added today), your points, level, badges and
+  the home's stars are kept in your home's record. Only members of the same
+  home can see them; product names are not part of it. The home owner can turn
+  the points system off.
 - **Photos:** photos you take to recognise products are sent to Google's Gemini
   service (Firebase AI Logic) for recognition. For some products (e.g. a pot
   dish) a small copy of the photo is stored with the item to recognise the
