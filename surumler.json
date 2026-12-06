@@ -1,5 +1,11 @@
 [
   {
+    "code": 488505,
+    "name": "06.12.2026 08:45",
+    "notes": "Ev görevleri: ev sahibi görev verir, yapan Yaptım der, onaylanınca puan kazanır (Aile Puanları → Görevler).",
+    "notes_en": "Home tasks: the owner sets tasks, whoever does one taps Done and earns points once approved (Family Points → Tasks)."
+  },
+  {
     "code": 487902,
     "name": "05.12.2026 22:42",
     "notes": "Ev sahibi her üye için yapay zekâ özelliklerini açıp kapatabilir (Evim → Aile ve davet kodu → üyeye dokun). Ödüllere süre, kişi sınırı ve Verildi işareti.",
@@ -151,10 +157,5 @@
     "code": 472927,
     "name": "25.11.2026 13:07",
     "notes": "Alışveriş listesinde ürün adı ve miktarı düzenlenebilir (ada dokunun). '2 kg domates' yazınca miktar ayrı görünür."
-  },
-  {
-    "code": 472884,
-    "name": "25.11.2026 12:24",
-    "notes": "Alışveriş listesi ve notlar: küçültünce kare kare, büyütünce satır satır (Dolabım gibi)."
   }
 ]

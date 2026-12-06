@@ -1,9 +1,9 @@
 {
-  "code": 487902,
-  "name": "05.12.2026 22:42",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-487902.apk",
-  "sha256": "66051a2af053d74d6264eb82d2f6a01a78f9ab4239a4a30fd7275c2a6466b3b2",
-  "size": 68987970,
-  "notes": "Ev sahibi her üye için yapay zekâ özelliklerini açıp kapatabilir (Evim → Aile ve davet kodu → üyeye dokun). Ödüllere süre, kişi sınırı ve Verildi işareti.",
-  "notes_en": "The home owner can turn AI features on or off per member (My home → Family and invite code → tap a member). Rewards get a time limit, a winner limit and a Given mark."
+  "code": 488505,
+  "name": "06.12.2026 08:45",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-488505.apk",
+  "sha256": "632f653ec5391ae93512b65da2da1fc673064f1884ef2128900fd153f8684a83",
+  "size": 69070018,
+  "notes": "Ev görevleri: ev sahibi görev verir, yapan Yaptım der, onaylanınca puan kazanır (Aile Puanları → Görevler).",
+  "notes_en": "Home tasks: the owner sets tasks, whoever does one taps Done and earns points once approved (Family Points → Tasks)."
 }
