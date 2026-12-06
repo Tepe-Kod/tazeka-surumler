@@ -1,9 +1,9 @@
 {
-  "code": 488565,
-  "name": "06.12.2026 09:45",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-488565.apk",
-  "sha256": "037f9d5832ff92ad99ec1d973813286fcb15df70e382dae45f6005443978c8fa",
-  "size": 69168362,
-  "notes": "Görevler yenilendi: görev ekleme ekranı, kabul/ret, düzenleme, ana sayfada görev kartı, bildirimler. Ev sahibi başka üyelere görev verme izni verebilir.",
-  "notes_en": "Tasks refreshed: new add-task screen, accept/decline, editing, a task card on the home screen and notifications. The owner can let other members give tasks."
+  "code": 488666,
+  "name": "06.12.2026 11:26",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-488666.apk",
+  "sha256": "b914a7fdec7734026792d9b785d4e58e64f7d50f07b1e9811aa23762fd037d2e",
+  "size": 69233898,
+  "notes": "Güncelleme düzeltmesi: dosya bozuk inerse uygulama baştan indirir; Baştan indir ve Tarayıcıda indir düğmeleri.",
+  "notes_en": "Update fix: if the download is damaged the app downloads again; Download again and Download in browser buttons."
 }

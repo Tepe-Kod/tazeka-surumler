@@ -1,5 +1,11 @@
 [
   {
+    "code": 488666,
+    "name": "06.12.2026 11:26",
+    "notes": "Güncelleme düzeltmesi: dosya bozuk inerse uygulama baştan indirir; Baştan indir ve Tarayıcıda indir düğmeleri.",
+    "notes_en": "Update fix: if the download is damaged the app downloads again; Download again and Download in browser buttons."
+  },
+  {
     "code": 488565,
     "name": "06.12.2026 09:45",
     "notes": "Görevler yenilendi: görev ekleme ekranı, kabul/ret, düzenleme, ana sayfada görev kartı, bildirimler. Ev sahibi başka üyelere görev verme izni verebilir.",
@@ -153,10 +159,5 @@
     "code": 473013,
     "name": "25.11.2026 14:33",
     "notes": "Yeni: Mutfağını tanıyalım (Ayarlar), Gün sonu ve evin rutinleri (Ayarlar > Rutinler ve gün sonu), tanıtım rehberi."
-  },
-  {
-    "code": 472950,
-    "name": "25.11.2026 13:30",
-    "notes": "Ana sayfayı aşağı çekince yenilenir ve güncelleme kontrol edilir. Sol altta son güncelleme saati."
   }
 ]
