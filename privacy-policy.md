@@ -33,6 +33,9 @@ collected, why, and how it is protected.
   the home's stars are kept in your home's record. Only members of the same
   home can see them; product names are not part of it. The home owner can turn
   the points system off.
+- **Home tasks:** tasks the home owner sets (e.g. "tidy the fridge"), who they
+  are for, who did them and when, and whether they were approved are kept in
+  your home's record. Only members of the same home can see them.
 - **Photos:** photos you take to recognise products are sent to Google's Gemini
   service (Firebase AI Logic) for recognition. For some products (e.g. a pot
   dish) a small copy of the photo is stored with the item to recognise the

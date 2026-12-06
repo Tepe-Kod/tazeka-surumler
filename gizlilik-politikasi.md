@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 6 Aralık 2026 (puanlar yönetim ekranında)
+Son güncelleme: 6 Aralık 2026 (ev görevleri eklendi)
 
 [English version](privacy-policy.md)
 
@@ -32,6 +32,9 @@ ve nasıl korunduğunu anlatır.
   sayıları (ör. bugün kaç ürün eklediğiniz), puanınız, seviyeniz, rozetleriniz
   ve evin yıldızları evinizin kaydında tutulur. Yalnızca aynı evin üyeleri
   görür; ürün adları bu kayda girmez. Ev sahibi puan sistemini kapatabilir.
+- **Ev görevleri:** ev sahibinin tanımladığı görevler (ör. "buzdolabını
+  düzenle"), kime verildiği, kimin ne zaman yaptığı ve onay durumu evinizin
+  kaydında tutulur. Yalnızca aynı evin üyeleri görür.
 - **Fotoğraflar:** ürün tanımak için çektiğiniz fotoğraflar tanıma amacıyla
   Google'ın Gemini hizmetine (Firebase AI Logic) gönderilir. Bazı ürünlerde
   (ör. tencere yemeği) fotoğrafın küçük bir kopyası ürün kaydıyla saklanır;
