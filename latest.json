@@ -1,9 +1,9 @@
 {
-  "code": 488666,
-  "name": "06.12.2026 11:26",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-488666.apk",
-  "sha256": "b914a7fdec7734026792d9b785d4e58e64f7d50f07b1e9811aa23762fd037d2e",
-  "size": 69233898,
-  "notes": "Güncelleme düzeltmesi: dosya bozuk inerse uygulama baştan indirir; Baştan indir ve Tarayıcıda indir düğmeleri.",
-  "notes_en": "Update fix: if the download is damaged the app downloads again; Download again and Download in browser buttons."
+  "code": 488763,
+  "name": "06.12.2026 13:03",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-488763.apk",
+  "sha256": "6e602f0dcc53339a56758ad5d66a8ab538d868fa8b75f2ef12384c266a991e82",
+  "size": 69315818,
+  "notes": "Görevi seçtiğin kişilere ver: 🏃 İlk yapan alır ya da 🤝 Hep birlikte (kabul eden herkes tam puan). ✅ Bugün yapılanlar: o gün kimin hangi görevi yaptığını ve puanını herkes görür.",
+  "notes_en": "Give a task to chosen people: 🏃 First to do it or 🤝 All together (everyone who accepts gets full points). ✅ Done today: everyone sees who did which task and their points."
 }
