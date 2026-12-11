@@ -1,9 +1,9 @@
 {
-  "code": 496544,
-  "name": "11.12.2026 22:44",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-496544.apk",
-  "sha256": "1ce3339f81da619c3c1ae58a72b414958ce42abf7ab3bfa5924a6c67ba6a3bce",
-  "size": 69553434,
-  "notes": "Ses efektleri: alışverişte kasa sesi, puanda para, yıldızda fanfar, görev onayında başarı melodisi, çöpe atınca buruşturma. Ayarlar → Ses ve titreşim. Yeni animasyonlar: açılış, boş ekranlar, alındı parıltısı, onay tiki, dönen yıldız.",
-  "notes_en": "Sound effects: cash register when shopping, coins for points, fanfare for stars, success tune on task approval, crumple when throwing away. Settings → Sound & vibration. New animations: splash, empty screens, bought sparkle, check mark, spinning star."
+  "code": 496599,
+  "name": "11.12.2026 23:39",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-496599.apk",
+  "sha256": "749f87c45b162079ea4d8eef2fab0938c39c9f3eb24a3b8c119840ed1bd79b09",
+  "size": 69872232,
+  "notes": "Temalar: Ayarlar → 🎨 Tema. 12 tema (sade, eğlenceli, çocuklar için Dinozor ve Uzay), açık/koyu seçimi. Menüler renkli simgeli kartlar, Ayarlar gruplu; düğmeler basınca küçülür.",
+  "notes_en": "Themes: Settings → 🎨 Theme. 12 themes (simple, fun, Dino and Space for kids), light/dark choice. Menus as cards with colourful icons, grouped Settings; buttons shrink when pressed."
 }

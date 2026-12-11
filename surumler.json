@@ -1,5 +1,11 @@
 [
   {
+    "code": 496599,
+    "name": "11.12.2026 23:39",
+    "notes": "Temalar: Ayarlar → 🎨 Tema. 12 tema (sade, eğlenceli, çocuklar için Dinozor ve Uzay), açık/koyu seçimi. Menüler renkli simgeli kartlar, Ayarlar gruplu; düğmeler basınca küçülür.",
+    "notes_en": "Themes: Settings → 🎨 Theme. 12 themes (simple, fun, Dino and Space for kids), light/dark choice. Menus as cards with colourful icons, grouped Settings; buttons shrink when pressed."
+  },
+  {
     "code": 496544,
     "name": "11.12.2026 22:44",
     "notes": "Ses efektleri: alışverişte kasa sesi, puanda para, yıldızda fanfar, görev onayında başarı melodisi, çöpe atınca buruşturma. Ayarlar → Ses ve titreşim. Yeni animasyonlar: açılış, boş ekranlar, alındı parıltısı, onay tiki, dönen yıldız.",
@@ -156,10 +162,5 @@
     "code": 473284,
     "name": "25.11.2026 19:04",
     "notes": "Gün sonu: ana sayfanın altında her zaman duran küçük '🌙 Bugün ne tükettiniz?' düğmesi. Dondurucudaki yemekler artık sorulmuyor; buzdolabı ve mutfaktaki pişmiş yemekler (börek, kek gibi fırın işleri dahil) soruluyor. Tarihi yaklaşanlarda ve pişmiş yemeklerde '🗑 Bozuldu' seçeneği. Hızlı eklemede kutunun adı 'Ürün ekle / çıkar'."
-  },
-  {
-    "code": 473246,
-    "name": "25.11.2026 18:26",
-    "notes": "Dolabım: kare görünümde basılı tutunca çoklu seçim (Sil, Yedim, Attım). Sesle eklemede 'Tekrar söyle' düğmesi."
   }
 ]
