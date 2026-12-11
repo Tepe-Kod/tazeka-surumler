@@ -1,5 +1,11 @@
 [
   {
+    "code": 496544,
+    "name": "11.12.2026 22:44",
+    "notes": "Ses efektleri: alışverişte kasa sesi, puanda para, yıldızda fanfar, görev onayında başarı melodisi, çöpe atınca buruşturma. Ayarlar → Ses ve titreşim. Yeni animasyonlar: açılış, boş ekranlar, alındı parıltısı, onay tiki, dönen yıldız.",
+    "notes_en": "Sound effects: cash register when shopping, coins for points, fanfare for stars, success tune on task approval, crumple when throwing away. Settings → Sound & vibration. New animations: splash, empty screens, bought sparkle, check mark, spinning star."
+  },
+  {
     "code": 488763,
     "name": "06.12.2026 13:03",
     "notes": "Görevi seçtiğin kişilere ver: 🏃 İlk yapan alır ya da 🤝 Hep birlikte (kabul eden herkes tam puan). ✅ Bugün yapılanlar: o gün kimin hangi görevi yaptığını ve puanını herkes görür.",
@@ -155,10 +161,5 @@
     "code": 473246,
     "name": "25.11.2026 18:26",
     "notes": "Dolabım: kare görünümde basılı tutunca çoklu seçim (Sil, Yedim, Attım). Sesle eklemede 'Tekrar söyle' düğmesi."
-  },
-  {
-    "code": 473177,
-    "name": "25.11.2026 17:17",
-    "notes": "Ana sayfada yemekler artık hemen görünüyor. Yeni: Notlar widget'ı (ana ekrana ekleyin)."
   }
 ]
