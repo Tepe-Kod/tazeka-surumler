@@ -1,5 +1,11 @@
 [
   {
+    "code": 496631,
+    "name": "12.12.2026 00:11",
+    "notes": "Gün sonu: tarihi geçen ama bozulmayan ürüne \"✅ Hâlâ iyi\" deyip tarihini +1/2/3/7 gün uzatabilirsiniz (et, süt ürünü ve pişmiş yemekte en fazla 1 gün). Dolabım'da da \"Hâlâ iyi, tarihi uzat\" düğmesi var.",
+    "notes_en": "Day end: for food past its date that is still fine, choose \"✅ Still good\" and extend the date by 1/2/3/7 days (at most 1 day for meat, dairy and cooked food). Also available in My Pantry as \"Still good, extend date\"."
+  },
+  {
     "code": 496599,
     "name": "11.12.2026 23:39",
     "notes": "Temalar: Ayarlar → 🎨 Tema. 12 tema (sade, eğlenceli, çocuklar için Dinozor ve Uzay), açık/koyu seçimi. Menüler renkli simgeli kartlar, Ayarlar gruplu; düğmeler basınca küçülür.",
@@ -157,10 +163,5 @@
     "code": 473320,
     "name": "25.11.2026 19:40",
     "notes": "Alışveriş rutinleri (Ayarlar > Alışveriş rutinleri): Pazar, Market gibi günler ve ürünler. O gün alışveriş listesinin üstünde dolapta olmayan ya da azalan ürünler öneri olarak çıkar (Listeye ekle / Hepsini listeye ekle). Eve gelince '🧺 Pazardan geldim': ürünler her zamanki miktarlarıyla işaretli gelir, tek düğmeyle dolaba eklenir ve listeden düşer. Miktarlar öğrenilir, sık alınanlar için 'Rutine ekleyeyim mi?' sorulur. Sabah bildirimi (08:00, değiştirilebilir)."
-  },
-  {
-    "code": 473284,
-    "name": "25.11.2026 19:04",
-    "notes": "Gün sonu: ana sayfanın altında her zaman duran küçük '🌙 Bugün ne tükettiniz?' düğmesi. Dondurucudaki yemekler artık sorulmuyor; buzdolabı ve mutfaktaki pişmiş yemekler (börek, kek gibi fırın işleri dahil) soruluyor. Tarihi yaklaşanlarda ve pişmiş yemeklerde '🗑 Bozuldu' seçeneği. Hızlı eklemede kutunun adı 'Ürün ekle / çıkar'."
   }
 ]

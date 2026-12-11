@@ -1,9 +1,9 @@
 {
-  "code": 496599,
-  "name": "11.12.2026 23:39",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-496599.apk",
-  "sha256": "749f87c45b162079ea4d8eef2fab0938c39c9f3eb24a3b8c119840ed1bd79b09",
-  "size": 69872232,
-  "notes": "Temalar: Ayarlar → 🎨 Tema. 12 tema (sade, eğlenceli, çocuklar için Dinozor ve Uzay), açık/koyu seçimi. Menüler renkli simgeli kartlar, Ayarlar gruplu; düğmeler basınca küçülür.",
-  "notes_en": "Themes: Settings → 🎨 Theme. 12 themes (simple, fun, Dino and Space for kids), light/dark choice. Menus as cards with colourful icons, grouped Settings; buttons shrink when pressed."
+  "code": 496631,
+  "name": "12.12.2026 00:11",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-496631.apk",
+  "sha256": "c51dbb7c8dedc8ad12313696d8cf47d7f6cbbd6e5133d34d1b18f30335b9bc81",
+  "size": 69888692,
+  "notes": "Gün sonu: tarihi geçen ama bozulmayan ürüne \"✅ Hâlâ iyi\" deyip tarihini +1/2/3/7 gün uzatabilirsiniz (et, süt ürünü ve pişmiş yemekte en fazla 1 gün). Dolabım'da da \"Hâlâ iyi, tarihi uzat\" düğmesi var.",
+  "notes_en": "Day end: for food past its date that is still fine, choose \"✅ Still good\" and extend the date by 1/2/3/7 days (at most 1 day for meat, dairy and cooked food). Also available in My Pantry as \"Still good, extend date\"."
 }
