@@ -1,9 +1,9 @@
 {
-  "code": 501652,
-  "name": "15.12.2026 11:52",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-501652.apk",
-  "sha256": "38c705169adfb00a1715e9ff3891ad12a1dce48af2a52d87bb415d31c7ad2c95",
-  "size": 70036312,
-  "notes": "Hazır yemekler kartı küçüldü ve alışveriş düğmelerinin altına geldi. Dondurucudakiler artık kartta yok; yalnızca dolaptaki ve mutfaktaki yemekler görünür. Kek, börek gibi evde pişenler için ürün eklerken/düzenlerken \"🏠 Evde yapıldı\" anahtarı var; işaretliler de kartta ve bildirimde yer alır.",
-  "notes_en": "The Ready meals card is now smaller and sits under the shopping buttons. Items in the freezer are no longer included; only food in the fridge and kitchen shows up. There is a new \"🏠 Made at home\" switch when adding or editing an item, so cakes, pastries and other home-cooked food also appear on the card and in notifications."
+  "code": 501782,
+  "name": "15.12.2026 14:02",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-501782.apk",
+  "sha256": "e92ca2d5bb66325d8cde6b8de77d32905d5ffbf1f5940cfb5b739312e79c1f88",
+  "size": 69970776,
+  "notes": "Ana sayfadaki Hazır yemekler artık Dolabım'ın en küçük görünümündeki gibi küçük karelerle tek satırda gösteriliyor. Ekrana 5 kare sığıyor, fazlası için sağa kaydırabilirsiniz. Karelere dokununca ürün paneli, başlığa dokununca tam liste açılır.",
+  "notes_en": "The Ready meals section on the home page now shows small squares in a single row, like the smallest view in My Pantry. Five squares fit on screen; swipe right for more. Tap a square for the item panel, or the title for the full list."
 }
