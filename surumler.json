@@ -1,5 +1,11 @@
 [
   {
+    "code": 501652,
+    "name": "15.12.2026 11:52",
+    "notes": "Hazır yemekler kartı küçüldü ve alışveriş düğmelerinin altına geldi. Dondurucudakiler artık kartta yok; yalnızca dolaptaki ve mutfaktaki yemekler görünür. Kek, börek gibi evde pişenler için ürün eklerken/düzenlerken \"🏠 Evde yapıldı\" anahtarı var; işaretliler de kartta ve bildirimde yer alır.",
+    "notes_en": "The Ready meals card is now smaller and sits under the shopping buttons. Items in the freezer are no longer included; only food in the fridge and kitchen shows up. There is a new \"🏠 Made at home\" switch when adding or editing an item, so cakes, pastries and other home-cooked food also appear on the card and in notifications."
+  },
+  {
     "code": 501591,
     "name": "15.12.2026 10:51",
     "notes": "Yeni: Hazır yemekler. Evdeki biri dolaba tencere yemeği eklediğinde ya da çıkardığında bildirim gelir. Ana sayfada ve Evim menüsünde dolaptaki yemekler, kimin yaptığı ve kaç günlük olduğu görünür. Bildirimleri Ayarlar → Bildirimler'den kapatabilirsiniz.",
@@ -159,10 +165,5 @@
     "code": 473488,
     "name": "25.11.2026 22:28",
     "notes": "Fiyat karşılaştırma: alışveriş listesinde ürünün yanındaki 💰 düğmesi (ya da ürüne basılı tutunca 'Fiyatları karşılaştır'). Ürün; Market Fiyatı (TÜBİTAK, yakın şubelerin fiyatları), Akakçe, Cimri ve Migros, A101, Şok, CarrefourSA sitelerinde uygulamanın içinde sekme sekme aranır. Taze üründe Market Fiyatı, paketli üründe Akakçe önde. Görünecek siteler Mağaza ayarlarından seçilir."
-  },
-  {
-    "code": 473419,
-    "name": "25.11.2026 21:19",
-    "notes": "Ana sayfadaki pazar kartı ikiye bölündü: solda 'Bugün pazar günü' ve öneri sayısı (alışveriş listesini açar), sağda '🧺 Pazardan geldim' (doğrudan dolaba ekleme ekranını açar). Kart rutin günü boyunca görünür; gelindiyse 'Pazardan geldin ✓' yazar."
   }
 ]

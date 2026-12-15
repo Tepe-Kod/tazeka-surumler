@@ -1,9 +1,9 @@
 {
-  "code": 501591,
-  "name": "15.12.2026 10:51",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-501591.apk",
-  "sha256": "c61b828783a8ccecb0674decab471182c1fadf56e022edf0835c54625a0f58d2",
-  "size": 69970776,
-  "notes": "Yeni: Hazır yemekler. Evdeki biri dolaba tencere yemeği eklediğinde ya da çıkardığında bildirim gelir. Ana sayfada ve Evim menüsünde dolaptaki yemekler, kimin yaptığı ve kaç günlük olduğu görünür. Bildirimleri Ayarlar → Bildirimler'den kapatabilirsiniz.",
-  "notes_en": "New: Ready meals. You get a notification when someone at home adds a pot of food to the fridge or takes it out. The home page and the My Home menu show the meals in the fridge, who made them and how old they are. You can turn the notifications off in Settings → Notifications."
+  "code": 501652,
+  "name": "15.12.2026 11:52",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-501652.apk",
+  "sha256": "38c705169adfb00a1715e9ff3891ad12a1dce48af2a52d87bb415d31c7ad2c95",
+  "size": 70036312,
+  "notes": "Hazır yemekler kartı küçüldü ve alışveriş düğmelerinin altına geldi. Dondurucudakiler artık kartta yok; yalnızca dolaptaki ve mutfaktaki yemekler görünür. Kek, börek gibi evde pişenler için ürün eklerken/düzenlerken \"🏠 Evde yapıldı\" anahtarı var; işaretliler de kartta ve bildirimde yer alır.",
+  "notes_en": "The Ready meals card is now smaller and sits under the shopping buttons. Items in the freezer are no longer included; only food in the fridge and kitchen shows up. There is a new \"🏠 Made at home\" switch when adding or editing an item, so cakes, pastries and other home-cooked food also appear on the card and in notifications."
 }
