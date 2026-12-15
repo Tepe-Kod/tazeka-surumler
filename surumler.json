@@ -1,5 +1,11 @@
 [
   {
+    "code": 501591,
+    "name": "15.12.2026 10:51",
+    "notes": "Yeni: Hazır yemekler. Evdeki biri dolaba tencere yemeği eklediğinde ya da çıkardığında bildirim gelir. Ana sayfada ve Evim menüsünde dolaptaki yemekler, kimin yaptığı ve kaç günlük olduğu görünür. Bildirimleri Ayarlar → Bildirimler'den kapatabilirsiniz.",
+    "notes_en": "New: Ready meals. You get a notification when someone at home adds a pot of food to the fridge or takes it out. The home page and the My Home menu show the meals in the fridge, who made them and how old they are. You can turn the notifications off in Settings → Notifications."
+  },
+  {
     "code": 496631,
     "name": "12.12.2026 00:11",
     "notes": "Gün sonu: tarihi geçen ama bozulmayan ürüne \"✅ Hâlâ iyi\" deyip tarihini +1/2/3/7 gün uzatabilirsiniz (et, süt ürünü ve pişmiş yemekte en fazla 1 gün). Dolabım'da da \"Hâlâ iyi, tarihi uzat\" düğmesi var.",
@@ -158,10 +164,5 @@
     "code": 473419,
     "name": "25.11.2026 21:19",
     "notes": "Ana sayfadaki pazar kartı ikiye bölündü: solda 'Bugün pazar günü' ve öneri sayısı (alışveriş listesini açar), sağda '🧺 Pazardan geldim' (doğrudan dolaba ekleme ekranını açar). Kart rutin günü boyunca görünür; gelindiyse 'Pazardan geldin ✓' yazar."
-  },
-  {
-    "code": 473320,
-    "name": "25.11.2026 19:40",
-    "notes": "Alışveriş rutinleri (Ayarlar > Alışveriş rutinleri): Pazar, Market gibi günler ve ürünler. O gün alışveriş listesinin üstünde dolapta olmayan ya da azalan ürünler öneri olarak çıkar (Listeye ekle / Hepsini listeye ekle). Eve gelince '🧺 Pazardan geldim': ürünler her zamanki miktarlarıyla işaretli gelir, tek düğmeyle dolaba eklenir ve listeden düşer. Miktarlar öğrenilir, sık alınanlar için 'Rutine ekleyeyim mi?' sorulur. Sabah bildirimi (08:00, değiştirilebilir)."
   }
 ]
