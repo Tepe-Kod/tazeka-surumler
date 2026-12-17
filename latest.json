@@ -1,9 +1,9 @@
 {
-  "code": 504800,
-  "name": "17.12.2026 16:20",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-504800.apk",
-  "sha256": "1d487261ec994be7f15e8d789f1c74270eea506704b16cbb768b156e7de81ce6",
-  "size": 70052696,
-  "notes": "Ekmek düğmesi artık bitince fark ettiriyor: ekmek az kalınca turuncu, bitince kırmızı çerçeve ve köşede \"Az\" / \"Bitti\" etiketi görünür. Ekmek yeniden eklenince işaret kalkar.",
-  "notes_en": "The Bread button now shows when bread runs out: orange border and an \"Low\" badge when bread is low, red border and a \"Finished\" badge when it is gone. The mark disappears once bread is added again."
+  "code": 504818,
+  "name": "17.12.2026 16:38",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-504818.apk",
+  "sha256": "284816bfa835ae0b4f30ed1b6a21bdd0803c8de57dbf0fd744cbd670a528a13d",
+  "size": 70102039,
+  "notes": "Galaxy Watch (Wear OS) için özet kutucuğu altyapısı: telefon, ekmek, alışveriş, süresi geçen ve hazır yemek sayısını saate gönderir.",
+  "notes_en": "Groundwork for a Galaxy Watch (Wear OS) summary tile: the phone sends bread, shopping, expired and home-made dish counts to the watch."
 }

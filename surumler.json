@@ -1,5 +1,11 @@
 [
   {
+    "code": 504818,
+    "name": "17.12.2026 16:38",
+    "notes": "Galaxy Watch (Wear OS) için özet kutucuğu altyapısı: telefon, ekmek, alışveriş, süresi geçen ve hazır yemek sayısını saate gönderir.",
+    "notes_en": "Groundwork for a Galaxy Watch (Wear OS) summary tile: the phone sends bread, shopping, expired and home-made dish counts to the watch."
+  },
+  {
     "code": 504800,
     "name": "17.12.2026 16:20",
     "notes": "Ekmek düğmesi artık bitince fark ettiriyor: ekmek az kalınca turuncu, bitince kırmızı çerçeve ve köşede \"Az\" / \"Bitti\" etiketi görünür. Ekmek yeniden eklenince işaret kalkar.",
@@ -163,10 +169,5 @@
     "code": 475677,
     "name": "27.11.2026 10:57",
     "notes": "Yemek düzenleme panelinde Sil ve Kaydet artık telefonun alt tuşlarının arkasında kalmıyor (diğer paneller de düzeltildi). Haftalık yemek listesinde ⋮ > Menüyü temizle: haftanın tamamı, bugünden sonrası ya da yalnızca diyet yemekleri; gün başlığında 'Bu günü temizle'. Silmeden önce onay sorulur, sonra 'Geri al' çıkar. Notlarda günü geçmiş hatırlatmalar turuncu zeminde, güncel notların altında."
-  },
-  {
-    "code": 474276,
-    "name": "26.11.2026 11:36",
-    "notes": "Yapay zekâ daha az hata verir: yavaş isteklerde bekleme süreleri uzatıldı, yoğunlukta birkaç saniye bekleyip yeniden deneniyor, haftalık menü istekleri aynı anda değil ikişer ikişer gidiyor. Premium'da aylık 200 yapay zekâ hakkı (adil kullanım); %80'de uyarı, Premium ekranında bu ayın kullanımı. Yönetim: genel ve eve özel aylık hak, yaklaşık maliyet (dolar/TL), fiyat ve kur ayarı."
   }
 ]
