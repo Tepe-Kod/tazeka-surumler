@@ -1,9 +1,9 @@
 {
-  "code": 504818,
-  "name": "17.12.2026 16:38",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-504818.apk",
-  "sha256": "284816bfa835ae0b4f30ed1b6a21bdd0803c8de57dbf0fd744cbd670a528a13d",
+  "code": 504953,
+  "name": "17.12.2026 18:53",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-504953.apk",
+  "sha256": "88c7a3725cf999785c67b8e7343f094cb719a58596dc7d5f6b482cb6f05d32bc",
   "size": 70102039,
-  "notes": "Galaxy Watch (Wear OS) için özet kutucuğu altyapısı: telefon, ekmek, alışveriş, süresi geçen ve hazır yemek sayısını saate gönderir.",
-  "notes_en": "Groundwork for a Galaxy Watch (Wear OS) summary tile: the phone sends bread, shopping, expired and home-made dish counts to the watch."
+  "notes": "Ana sayfada alışveriş listesinin ve dolabın bazen boş görünmesi düzeltildi.",
+  "notes_en": "Fixed the shopping list and pantry sometimes showing empty on the home screen."
 }

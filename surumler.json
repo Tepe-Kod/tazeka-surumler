@@ -1,5 +1,11 @@
 [
   {
+    "code": 504953,
+    "name": "17.12.2026 18:53",
+    "notes": "Ana sayfada alışveriş listesinin ve dolabın bazen boş görünmesi düzeltildi.",
+    "notes_en": "Fixed the shopping list and pantry sometimes showing empty on the home screen."
+  },
+  {
     "code": 504818,
     "name": "17.12.2026 16:38",
     "notes": "Galaxy Watch (Wear OS) için özet kutucuğu altyapısı: telefon, ekmek, alışveriş, süresi geçen ve hazır yemek sayısını saate gönderir.",
@@ -164,10 +170,5 @@
     "code": 476936,
     "name": "28.11.2026 07:56",
     "notes": "Hızlı eklemede ve alışveriş listesinde ürün yazarken '🌐 İnternette bulunanlar': markalı ürünlerin tam adı ve görseli (Open Food Facts). Dokununca o adla ve görseliyle eklenir; alışveriş listesinden dolaba da görseliyle geçer."
-  },
-  {
-    "code": 475677,
-    "name": "27.11.2026 10:57",
-    "notes": "Yemek düzenleme panelinde Sil ve Kaydet artık telefonun alt tuşlarının arkasında kalmıyor (diğer paneller de düzeltildi). Haftalık yemek listesinde ⋮ > Menüyü temizle: haftanın tamamı, bugünden sonrası ya da yalnızca diyet yemekleri; gün başlığında 'Bu günü temizle'. Silmeden önce onay sorulur, sonra 'Geri al' çıkar. Notlarda günü geçmiş hatırlatmalar turuncu zeminde, güncel notların altında."
   }
 ]
