@@ -1,9 +1,9 @@
 {
-  "code": 501847,
-  "name": "15.12.2026 15:07",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-501847.apk",
-  "sha256": "26d35f18e4a37d74bd384f88013433d6cbff09422aba79f992091e77c0b9d361",
+  "code": 504800,
+  "name": "17.12.2026 16:20",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-504800.apk",
+  "sha256": "1d487261ec994be7f15e8d789f1c74270eea506704b16cbb768b156e7de81ce6",
   "size": 70052696,
-  "notes": "Ana sayfadaki Hazır yemekler şeridi yenilendi: her karede küçük yemek görseli (fotoğraf çektiyseniz o), altında yapıldığı gün yazıyor. Çerçeve ve şerit güne göre renkleniyor: 0-2 gün yeşil, 3. gün turuncu, 4 gün ve üstü kırmızı. Kalori ve sağlık işaretleri kaldırıldı.",
-  "notes_en": "The Ready meals strip on the home page has been redesigned: each square shows a small picture of the dish (your photo if you took one) with the day it was made underneath. The border and strip are colour-coded by age: days 0-2 green, day 3 orange, 4+ days red. Calorie and health badges are gone."
+  "notes": "Ekmek düğmesi artık bitince fark ettiriyor: ekmek az kalınca turuncu, bitince kırmızı çerçeve ve köşede \"Az\" / \"Bitti\" etiketi görünür. Ekmek yeniden eklenince işaret kalkar.",
+  "notes_en": "The Bread button now shows when bread runs out: orange border and an \"Low\" badge when bread is low, red border and a \"Finished\" badge when it is gone. The mark disappears once bread is added again."
 }

@@ -1,5 +1,11 @@
 [
   {
+    "code": 504800,
+    "name": "17.12.2026 16:20",
+    "notes": "Ekmek düğmesi artık bitince fark ettiriyor: ekmek az kalınca turuncu, bitince kırmızı çerçeve ve köşede \"Az\" / \"Bitti\" etiketi görünür. Ekmek yeniden eklenince işaret kalkar.",
+    "notes_en": "The Bread button now shows when bread runs out: orange border and an \"Low\" badge when bread is low, red border and a \"Finished\" badge when it is gone. The mark disappears once bread is added again."
+  },
+  {
     "code": 501847,
     "name": "15.12.2026 15:07",
     "notes": "Ana sayfadaki Hazır yemekler şeridi yenilendi: her karede küçük yemek görseli (fotoğraf çektiyseniz o), altında yapıldığı gün yazıyor. Çerçeve ve şerit güne göre renkleniyor: 0-2 gün yeşil, 3. gün turuncu, 4 gün ve üstü kırmızı. Kalori ve sağlık işaretleri kaldırıldı.",
@@ -162,10 +168,5 @@
     "code": 474276,
     "name": "26.11.2026 11:36",
     "notes": "Yapay zekâ daha az hata verir: yavaş isteklerde bekleme süreleri uzatıldı, yoğunlukta birkaç saniye bekleyip yeniden deneniyor, haftalık menü istekleri aynı anda değil ikişer ikişer gidiyor. Premium'da aylık 200 yapay zekâ hakkı (adil kullanım); %80'de uyarı, Premium ekranında bu ayın kullanımı. Yönetim: genel ve eve özel aylık hak, yaklaşık maliyet (dolar/TL), fiyat ve kur ayarı."
-  },
-  {
-    "code": 473548,
-    "name": "25.11.2026 23:28",
-    "notes": "Ana sayfada 'Önce bunları tüket' bölümüne büyüt/küçült (satır ve kare görünüm, telefonda hatırlanır). Fiyat ekranından Akakçe ve Cimri çıkarıldı. Alışveriş listesinde 🔍 'Diğer mağazalarda ara' düğmesi satıra geri geldi."
   }
 ]
