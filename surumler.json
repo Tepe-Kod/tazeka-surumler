@@ -1,5 +1,11 @@
 [
   {
+    "code": 506304,
+    "name": "18.12.2026 17:24",
+    "notes": "Premium: paketteki evler yapay zekâ hakkını ortak kullanır (1 ev 200, 2 ev 275, 3 ev 350). Kampanyalar premium ekranında ve ana sayfada görünür. Akşam yemeği önerisi evdeki telefonlarla paylaşılır.",
+    "notes_en": "Premium: homes in a plan share AI uses (1 home 200, 2 homes 275, 3 homes 350). Campaigns appear on the Premium screen and home screen. The dinner suggestion is shared by the phones at home."
+  },
+  {
     "code": 505915,
     "name": "18.12.2026 10:55",
     "notes": "Evdekilere sor: bir ürüne ya da hazır yemeğe \"Bitti mi?\" diye sorabilirsin. Seçtiğin kişilere bildirim gider; Bitti, Attık, Az kaldı ya da Bitmedi cevabı dolaba işlenir ve sana haber verilir.",
@@ -167,10 +173,5 @@
     "code": 482775,
     "name": "02.12.2026 09:15",
     "notes": "Alışveriş listesinde ürüne dokununca, ürün dolapta varsa en üstte dolaptaki durumu çıkar: 'Dolapta bitti' ile tek dokunuşla bitti yapın ya da 'Ürünü aç' ile Dolabım'daki ürün panelini açın. Basılı tutunca açılan menüde de 'Dolaptaki ürünü aç' var."
-  },
-  {
-    "code": 481752,
-    "name": "01.12.2026 16:12",
-    "notes": "Hesabım açılınca ya da aşağı çekilince hesap yenilenir: e-postanızı doğruladıysanız 'doğrulandı' hemen görünür. Ana sayfadaki doğrulama hatırlatması da doğrulanınca kendiliğinden kalkar."
   }
 ]
