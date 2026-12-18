@@ -1,5 +1,11 @@
 [
   {
+    "code": 505822,
+    "name": "18.12.2026 09:22",
+    "notes": "Hâlâ iyi: tarih uzatma artık döner çarkla, 1-30 gün arası istediğin gün seçilir. Et, süt, şarküteri ve pişmiş yemekte 1 günden fazlası kırmızı uyarı verir.",
+    "notes_en": "Still good: extend the date with a wheel, any day from 1 to 30. Meat, dairy, deli and cooked food show a red warning above 1 day."
+  },
+  {
     "code": 504953,
     "name": "17.12.2026 18:53",
     "notes": "Ana sayfada alışveriş listesinin ve dolabın bazen boş görünmesi düzeltildi.",
@@ -165,10 +171,5 @@
     "code": 481702,
     "name": "01.12.2026 15:22",
     "notes": "Google ile giriş (giriş ekranında 'Google ile devam et'; şifreli hesaba Hesabım'dan Google bağlanabilir). E-postayla yeni üyelikte e-posta doğrulama. İsteğe bağlı cep telefonu (kayıtta ve Hesabım'da). Ayarlar ve Uygulama sayfasında 'Görüş ve öneri gönder': öneri, hata ya da sorunuzu ekran görüntüsüyle geliştiriciye yazın, cevabı uygulamada görün."
-  },
-  {
-    "code": 476936,
-    "name": "28.11.2026 07:56",
-    "notes": "Hızlı eklemede ve alışveriş listesinde ürün yazarken '🌐 İnternette bulunanlar': markalı ürünlerin tam adı ve görseli (Open Food Facts). Dokununca o adla ve görseliyle eklenir; alışveriş listesinden dolaba da görseliyle geçer."
   }
 ]

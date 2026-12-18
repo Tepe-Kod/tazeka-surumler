@@ -1,9 +1,9 @@
 {
-  "code": 504953,
-  "name": "17.12.2026 18:53",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-504953.apk",
-  "sha256": "88c7a3725cf999785c67b8e7343f094cb719a58596dc7d5f6b482cb6f05d32bc",
-  "size": 70102039,
-  "notes": "Ana sayfada alışveriş listesinin ve dolabın bazen boş görünmesi düzeltildi.",
-  "notes_en": "Fixed the shopping list and pantry sometimes showing empty on the home screen."
+  "code": 505822,
+  "name": "18.12.2026 09:22",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-505822.apk",
+  "sha256": "6243098672ad0b3d76985ffb6035cec2e7170a4f010055954cdbd58e198d3fdd",
+  "size": 70151191,
+  "notes": "Hâlâ iyi: tarih uzatma artık döner çarkla, 1-30 gün arası istediğin gün seçilir. Et, süt, şarküteri ve pişmiş yemekte 1 günden fazlası kırmızı uyarı verir.",
+  "notes_en": "Still good: extend the date with a wheel, any day from 1 to 30. Meat, dairy, deli and cooked food show a red warning above 1 day."
 }
