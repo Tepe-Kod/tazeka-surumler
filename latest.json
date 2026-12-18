@@ -1,9 +1,9 @@
 {
-  "code": 505822,
-  "name": "18.12.2026 09:22",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-505822.apk",
-  "sha256": "6243098672ad0b3d76985ffb6035cec2e7170a4f010055954cdbd58e198d3fdd",
-  "size": 70151191,
-  "notes": "Hâlâ iyi: tarih uzatma artık döner çarkla, 1-30 gün arası istediğin gün seçilir. Et, süt, şarküteri ve pişmiş yemekte 1 günden fazlası kırmızı uyarı verir.",
-  "notes_en": "Still good: extend the date with a wheel, any day from 1 to 30. Meat, dairy, deli and cooked food show a red warning above 1 day."
+  "code": 505915,
+  "name": "18.12.2026 10:55",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-505915.apk",
+  "sha256": "f14178a352786ce12bd27b721262cc00bfd2f22d51145777ac7d9a94a6c2e216",
+  "size": 70183959,
+  "notes": "Evdekilere sor: bir ürüne ya da hazır yemeğe \"Bitti mi?\" diye sorabilirsin. Seçtiğin kişilere bildirim gider; Bitti, Attık, Az kaldı ya da Bitmedi cevabı dolaba işlenir ve sana haber verilir.",
+  "notes_en": "Ask the household: ask chosen members whether a product or dish is finished. Their answer (Finished, Thrown away, Running low, Not yet) updates the fridge and you are notified."
 }

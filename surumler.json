@@ -1,5 +1,11 @@
 [
   {
+    "code": 505915,
+    "name": "18.12.2026 10:55",
+    "notes": "Evdekilere sor: bir ürüne ya da hazır yemeğe \"Bitti mi?\" diye sorabilirsin. Seçtiğin kişilere bildirim gider; Bitti, Attık, Az kaldı ya da Bitmedi cevabı dolaba işlenir ve sana haber verilir.",
+    "notes_en": "Ask the household: ask chosen members whether a product or dish is finished. Their answer (Finished, Thrown away, Running low, Not yet) updates the fridge and you are notified."
+  },
+  {
     "code": 505822,
     "name": "18.12.2026 09:22",
     "notes": "Hâlâ iyi: tarih uzatma artık döner çarkla, 1-30 gün arası istediğin gün seçilir. Et, süt, şarküteri ve pişmiş yemekte 1 günden fazlası kırmızı uyarı verir.",
@@ -166,10 +172,5 @@
     "code": 481752,
     "name": "01.12.2026 16:12",
     "notes": "Hesabım açılınca ya da aşağı çekilince hesap yenilenir: e-postanızı doğruladıysanız 'doğrulandı' hemen görünür. Ana sayfadaki doğrulama hatırlatması da doğrulanınca kendiliğinden kalkar."
-  },
-  {
-    "code": 481702,
-    "name": "01.12.2026 15:22",
-    "notes": "Google ile giriş (giriş ekranında 'Google ile devam et'; şifreli hesaba Hesabım'dan Google bağlanabilir). E-postayla yeni üyelikte e-posta doğrulama. İsteğe bağlı cep telefonu (kayıtta ve Hesabım'da). Ayarlar ve Uygulama sayfasında 'Görüş ve öneri gönder': öneri, hata ya da sorunuzu ekran görüntüsüyle geliştiriciye yazın, cevabı uygulamada görün."
   }
 ]
