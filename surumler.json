@@ -1,5 +1,11 @@
 [
   {
+    "code": 506726,
+    "name": "19.12.2026 00:26",
+    "notes": "Sağlık uyarıları daha güvenli: ortak besin kayıtlarında alerjen silinemez, \"glutensiz\" gibi etiketleri yalnızca kaydı ekleyen ekleyebilir. Başka ailelerin girdiği etiketler yeşil işaret vermez; barkodlu üründe paket bilgisi Open Food Facts'ten okunur.",
+    "notes_en": "Safer health warnings: allergens can't be removed from shared nutrition records, and only the person who added a record can add labels like \"gluten-free\". Labels entered by other families don't give a green mark; for barcoded products, package info is read from Open Food Facts."
+  },
+  {
     "code": 506304,
     "name": "18.12.2026 17:24",
     "notes": "Premium: paketteki evler yapay zekâ hakkını ortak kullanır (1 ev 200, 2 ev 275, 3 ev 350). Kampanyalar premium ekranında ve ana sayfada görünür. Akşam yemeği önerisi evdeki telefonlarla paylaşılır.",
@@ -168,10 +174,5 @@
     "code": 482940,
     "name": "02.12.2026 12:00",
     "notes": "Yeni: Ürün panelinde 🥗 Besin değerleri — enerji, şeker, yağ, tuz için trafik ışığı, Nutri-Score ve etiketler (dokununca ne anlama geldiği yazar). Değeri olmayan üründe paketteki etiketin fotoğrafını çekip okutabilir ya da elle girebilirsiniz; eklediğiniz değerlerden aynı ürünü ekleyen herkes faydalanır."
-  },
-  {
-    "code": 482775,
-    "name": "02.12.2026 09:15",
-    "notes": "Alışveriş listesinde ürüne dokununca, ürün dolapta varsa en üstte dolaptaki durumu çıkar: 'Dolapta bitti' ile tek dokunuşla bitti yapın ya da 'Ürünü aç' ile Dolabım'daki ürün panelini açın. Basılı tutunca açılan menüde de 'Dolaptaki ürünü aç' var."
   }
 ]

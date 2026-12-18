@@ -1,9 +1,9 @@
 {
-  "code": 506304,
-  "name": "18.12.2026 17:24",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-506304.apk",
-  "sha256": "cd646327422a6cb3fc1525380ba5798b49d47c5ebc6b158235af5c7084c89011",
+  "code": 506726,
+  "name": "19.12.2026 00:26",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-506726.apk",
+  "sha256": "1d8d7416336411dcbaadc1d98e0ca7646ddebb571c2308ae736091d652f40130",
   "size": 70282263,
-  "notes": "Premium: paketteki evler yapay zekâ hakkını ortak kullanır (1 ev 200, 2 ev 275, 3 ev 350). Kampanyalar premium ekranında ve ana sayfada görünür. Akşam yemeği önerisi evdeki telefonlarla paylaşılır.",
-  "notes_en": "Premium: homes in a plan share AI uses (1 home 200, 2 homes 275, 3 homes 350). Campaigns appear on the Premium screen and home screen. The dinner suggestion is shared by the phones at home."
+  "notes": "Sağlık uyarıları daha güvenli: ortak besin kayıtlarında alerjen silinemez, \"glutensiz\" gibi etiketleri yalnızca kaydı ekleyen ekleyebilir. Başka ailelerin girdiği etiketler yeşil işaret vermez; barkodlu üründe paket bilgisi Open Food Facts'ten okunur.",
+  "notes_en": "Safer health warnings: allergens can't be removed from shared nutrition records, and only the person who added a record can add labels like \"gluten-free\". Labels entered by other families don't give a green mark; for barcoded products, package info is read from Open Food Facts."
 }
