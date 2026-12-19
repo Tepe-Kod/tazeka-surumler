@@ -1,5 +1,11 @@
 [
   {
+    "code": 507425,
+    "name": "19.12.2026 12:05",
+    "notes": "Google girişi hata verirse ekranda nedeniyle birlikte uygulamanın imza bilgisi de görünür; sorunu bulmamıza yardımcı olur.",
+    "notes_en": "If Google sign-in fails, the app's signature info now shows next to the reason, which helps us find the problem."
+  },
+  {
     "code": 507256,
     "name": "19.12.2026 09:16",
     "notes": "Google ile giriş sorunu olursa artık nedeni ekranda yazıyor; çözmemize yardımcı olur.",
@@ -170,10 +176,5 @@
     "code": 483106,
     "name": "02.12.2026 14:46",
     "notes": "Kalori işareti karelerin sol üstüne taşındı. Besin değerleri sayfası daha sade: açıklamalar doğrudan görünür, Nutri-Score ve kalori ölçek hâlinde. Yeni: değeri olmayan üründe 'Besin değerlerini bul' — arşivde ve internette arar. Dolabım menüsünde 'Eksik besin değerlerini bul'."
-  },
-  {
-    "code": 483062,
-    "name": "02.12.2026 14:02",
-    "notes": "Yeni: Ayarlar → Sağlık ve beslenme. Çölyak, favizm, vegan, alerji gibi tercihleri seçin; uygun olmayan ürünler Dolabım ve alışveriş listesinde kırmızı işaretlenir, menü önerileri de buna uyar. Ürünlerde 🔥 kalori işareti var. Besin değerleri ürün panelinde artık büyük bir kart."
   }
 ]
