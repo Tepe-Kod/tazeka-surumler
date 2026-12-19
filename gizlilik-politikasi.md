@@ -106,6 +106,14 @@ ve nasıl korunduğunu anlatır.
   kişinin adı, paketi ve bitiş tarihi görünür. Evlerin deneme süresi ve
   haftalık yapay zekâ hakkı sayısı da kaydedilir.
 
+- **Yapay zekâ ve Google:** yapay zekâ özellikleri Google'ın Gemini hizmetinin
+  ücretsiz katmanını kullanır. Google, bu katmana gönderilen içeriği (fotoğraf,
+  ürün adı, tarif isteği) kendi ürünlerini geliştirmek için kullanabilir; bu
+  içerik Google çalışanlarınca incelenebilir. Bu yüzden yapay zekâya kişisel ya
+  da hassas bilgi içeren fotoğraf göndermeyin. TAZEKA adınızı, e-postanızı ve ev
+  bilgilerinizi Gemini'ye göndermez. Ayrıntılar: Google Gemini API Ek Hizmet
+  Şartları.
+
 ## Kullanılan hizmetler
 
 - Google Firebase (giriş, e-posta doğrulama, veritabanı, yapay zekâ)

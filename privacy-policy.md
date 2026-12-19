@@ -109,6 +109,13 @@ collected, why, and how it is protected.
   covered by the subscription, the subscriber's name, pack and end date are
   visible. Homes' trial period and weekly AI use count are also recorded.
 
+- **AI and Google:** AI features use the free tier of Google's Gemini service.
+  Google may use content sent to this tier (photos, product names, recipe
+  requests) to improve its own products, and this content may be reviewed by
+  Google staff. So please do not send photos with personal or sensitive
+  information to the AI. TAZEKA does not send your name, email or home
+  information to Gemini. Details: Google Gemini API Additional Terms of Service.
+
 ## Services used
 
 - Google Firebase (sign-in, email verification, database, AI)
