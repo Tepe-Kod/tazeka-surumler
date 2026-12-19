@@ -1,5 +1,11 @@
 [
   {
+    "code": 507977,
+    "name": "19.12.2026 21:17",
+    "notes": "Son sürümler listesi Play'e uygun hale getirildi; güncelleme hazır olunca bildirir.",
+    "notes_en": "Recent versions list adapted to Play; shows when an update is ready."
+  },
+  {
     "code": 507924,
     "name": "19.12.2026 20:24",
     "notes": "Google ile giriş iyileştirildi; güvenlik düzeltmeleri.",
@@ -172,11 +178,5 @@
     "name": "05.12.2026 16:16",
     "notes": "Yönetim bölümü ayrı bir uygulamaya taşındı; aile uygulaması daha sade ve güvenli.",
     "notes_en": "Admin tools moved to a separate app; the family app is simpler and more secure."
-  },
-  {
-    "code": 487447,
-    "name": "05.12.2026 15:07",
-    "notes": "Güncellemeden sonra 'Yenilikler' kartı. Fiyat ekranında market oturumu bilgisi ve 'Market oturumlarını kapat'.",
-    "notes_en": "'What's new' card after an update. Store session info and 'Sign out of stores' on the price screen."
   }
 ]
