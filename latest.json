@@ -1,9 +1,9 @@
 {
-  "code": 507740,
-  "name": "19.12.2026 17:20",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507740.apk",
-  "sha256": "b9002b12fdec4a6436903dc7711e4bbaf7387c4bb063c2a6b23ea1165f0f0bdc",
+  "code": 507924,
+  "name": "19.12.2026 20:24",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507924.apk",
+  "sha256": "cef5e6905c2469de1c118408307d9cdb61bbd41ce215a5c2f88971758836c04a",
   "size": 70331415,
-  "notes": "Google girişi hata verirse otomatik tarayıcı yolu. Hatalar Yönetim'e düşer.",
-  "notes_en": "If Google sign-in fails it falls back to the browser. Errors are reported to the admin panel."
+  "notes": "Google ile giriş iyileştirildi; güvenlik düzeltmeleri.",
+  "notes_en": "Improved Google sign-in; security fixes."
 }
