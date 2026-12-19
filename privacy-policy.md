@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 6 December 2026
+Last updated: 19 December 2026
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -93,6 +93,10 @@ collected, why, and how it is protected.
   saved. E-mail addresses and phone numbers are removed from the description.
   Only TepeKod sees them, to find and fix problems. If you delete your
   account, these records are deleted too.
+- **Smartwatch:** if you use the TAZEKA watch app (Wear OS), your kitchen
+  summary and shopping list are sent from your phone directly to your watch.
+  When you mark an item as bought on the watch, the request goes to your
+  phone and the phone updates the list. This data is not sent anywhere else.
 - **Price comparison:** when you tap the 💰 button on the shopping list, the
   product name is searched on the site you choose (Market Fiyatı or store
   websites) in the in-app browser. Only the product name goes to these sites;

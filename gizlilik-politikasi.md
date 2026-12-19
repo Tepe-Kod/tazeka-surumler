@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 6 Aralık 2026 (ev görevleri eklendi)
+Son güncelleme: 19 Aralık 2026 (akıllı saat eklendi)
 
 [English version](privacy-policy.md)
 
@@ -89,6 +89,10 @@ ve nasıl korunduğunu anlatır.
   zamanı, TAZEKA sürümü ve hesabınız kaydedilir. E-posta ve telefon numarası
   gibi bilgiler açıklamadan ayıklanır. Yalnızca TepeKod görür; sorunları
   bulmak için kullanılır. Hesabınızı silerseniz bu kayıtlar da silinir.
+- **Akıllı saat:** TAZEKA saat uygulamasını (Wear OS) kullanıyorsanız mutfak
+  özeti ve alınacaklar listeniz telefonunuzdan doğrudan saatinize gönderilir.
+  Saatte "alındı" dediğinizde istek telefonunuza gider ve listeye telefon
+  yazar. Bu bilgiler başka bir yere gönderilmez.
 - **Fiyat karşılaştırma:** alışveriş listesinde 💰 düğmesine dokunduğunuzda
   ürünün adı, seçtiğiniz sitede (Market Fiyatı ya da mağaza siteleri) uygulamanın içindeki tarayıcıda aranır. Bu sitelere yalnızca
   ürün adı gider; adınız, e-postanız ve mutfak bilgileriniz gönderilmez.
