@@ -84,6 +84,11 @@ ve nasıl korunduğunu anlatır.
   metin bu kayıtlara girmez. Uygulamanın düzgün çalışmasını izlemek, hataları
   bulmak ve maliyeti kontrol etmek için yalnızca TepeKod görür. Hesabınızı
   silerseniz bu kayıtlar adınız ve e-postanız olmadan istatistik olarak kalır.
+- **Hata kayıtları:** uygulama bir hatayla karşılaşırsa (ör. Google ile giriş
+  sorunu, bağlantı ya da uygulama hatası) hatanın türü, kısa teknik açıklaması,
+  zamanı, TAZEKA sürümü ve hesabınız kaydedilir. E-posta ve telefon numarası
+  gibi bilgiler açıklamadan ayıklanır. Yalnızca TepeKod görür; sorunları
+  bulmak için kullanılır. Hesabınızı silerseniz bu kayıtlar da silinir.
 - **Fiyat karşılaştırma:** alışveriş listesinde 💰 düğmesine dokunduğunuzda
   ürünün adı, seçtiğiniz sitede (Market Fiyatı ya da mağaza siteleri) uygulamanın içindeki tarayıcıda aranır. Bu sitelere yalnızca
   ürün adı gider; adınız, e-postanız ve mutfak bilgileriniz gönderilmez.

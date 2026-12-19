@@ -87,6 +87,12 @@ collected, why, and how it is protected.
   these records. Only TepeKod sees them, to monitor that the app works
   properly, find bugs and control costs. If you delete your account, these
   records remain as statistics without your name and email.
+- **Error logs:** if the app runs into an error (for example a Google
+  sign-in problem, a connection or app error), the error type, a short
+  technical description, the time, the TAZEKA version and your account are
+  saved. E-mail addresses and phone numbers are removed from the description.
+  Only TepeKod sees them, to find and fix problems. If you delete your
+  account, these records are deleted too.
 - **Price comparison:** when you tap the 💰 button on the shopping list, the
   product name is searched on the site you choose (Market Fiyatı or store
   websites) in the in-app browser. Only the product name goes to these sites;
