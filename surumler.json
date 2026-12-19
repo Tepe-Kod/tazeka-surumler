@@ -1,5 +1,11 @@
 [
   {
+    "code": 507740,
+    "name": "19.12.2026 17:20",
+    "notes": "Google girişi hata verirse otomatik tarayıcı yolu. Hatalar Yönetim'e düşer.",
+    "notes_en": "If Google sign-in fails it falls back to the browser. Errors are reported to the admin panel."
+  },
+  {
     "code": 507578,
     "name": "19.12.2026 14:38",
     "notes": "Arka planda güvenlik iyileştirmesi (yapay zekâ ve veri isteklerini koruyan altyapı). Görünen bir değişiklik yok.",
@@ -172,10 +178,5 @@
     "name": "04.12.2026 00:36",
     "notes": "Yeni: Ayarlar → 🌐 Dil / Language ile Türkçe ya da İngilizce. Marketler bulunduğunuz ülkeye göre gelir (📍 Konumumu güncelle); ⭐ ile varsayılan market en başta, sürükleyerek sıralama. Fiyat karşılaştırma ekranı yenilendi. Tarifler artık hep Türkçe.",
     "notes_en": "New: Settings → 🌐 Language: Turkish or English. Stores follow the country you're in (📍 Update my location); ⭐ puts your default store first, drag to reorder. The price comparison screen is refreshed. Recipes always come in your language."
-  },
-  {
-    "code": 484539,
-    "name": "03.12.2026 14:39",
-    "notes": "Haftalık menü yenilendi: yemekler tek tek görünür, her birinin 1 kişilik kalorisi ve günlük toplam yazar. Yemeğe dokununca tarifi açılır: malzemeler (evde var/yok), eksikleri listeye ekleme ve yapılışı. Yemek önerilerinde de porsiyon kalorisi var."
   }
 ]

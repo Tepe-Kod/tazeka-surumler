@@ -1,9 +1,9 @@
 {
-  "code": 507578,
-  "name": "19.12.2026 14:38",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507578.apk",
-  "sha256": "9059c2dc092aa539060ff868f7b57da0c5a65ad2a4ee0130fe9caa7018e95351",
-  "size": 70298647,
-  "notes": "Arka planda güvenlik iyileştirmesi (yapay zekâ ve veri isteklerini koruyan altyapı). Görünen bir değişiklik yok.",
-  "notes_en": "Behind-the-scenes security improvement (protection for AI and data requests). Nothing changes on screen."
+  "code": 507740,
+  "name": "19.12.2026 17:20",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507740.apk",
+  "sha256": "b9002b12fdec4a6436903dc7711e4bbaf7387c4bb063c2a6b23ea1165f0f0bdc",
+  "size": 70331415,
+  "notes": "Google girişi hata verirse otomatik tarayıcı yolu. Hatalar Yönetim'e düşer.",
+  "notes_en": "If Google sign-in fails it falls back to the browser. Errors are reported to the admin panel."
 }
