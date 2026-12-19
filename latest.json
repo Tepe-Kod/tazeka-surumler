@@ -1,9 +1,9 @@
 {
-  "code": 507425,
-  "name": "19.12.2026 12:05",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507425.apk",
-  "sha256": "e8f3dc5a956dda2d15c5ae10123066f98814f23d735344b6b71fdebe0bce1e53",
-  "size": 70282263,
-  "notes": "Google girişi hata verirse ekranda nedeniyle birlikte uygulamanın imza bilgisi de görünür; sorunu bulmamıza yardımcı olur.",
-  "notes_en": "If Google sign-in fails, the app's signature info now shows next to the reason, which helps us find the problem."
+  "code": 507578,
+  "name": "19.12.2026 14:38",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507578.apk",
+  "sha256": "9059c2dc092aa539060ff868f7b57da0c5a65ad2a4ee0130fe9caa7018e95351",
+  "size": 70298647,
+  "notes": "Arka planda güvenlik iyileştirmesi (yapay zekâ ve veri isteklerini koruyan altyapı). Görünen bir değişiklik yok.",
+  "notes_en": "Behind-the-scenes security improvement (protection for AI and data requests). Nothing changes on screen."
 }
