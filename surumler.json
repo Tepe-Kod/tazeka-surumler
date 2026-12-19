@@ -1,5 +1,11 @@
 [
   {
+    "code": 507256,
+    "name": "19.12.2026 09:16",
+    "notes": "Google ile giriş sorunu olursa artık nedeni ekranda yazıyor; çözmemize yardımcı olur.",
+    "notes_en": "If Google sign-in fails, the reason now shows on screen, which helps us fix it."
+  },
+  {
     "code": 506726,
     "name": "19.12.2026 00:26",
     "notes": "Sağlık uyarıları daha güvenli: ortak besin kayıtlarında alerjen silinemez, \"glutensiz\" gibi etiketleri yalnızca kaydı ekleyen ekleyebilir. Başka ailelerin girdiği etiketler yeşil işaret vermez; barkodlu üründe paket bilgisi Open Food Facts'ten okunur.",
@@ -169,10 +175,5 @@
     "code": 483062,
     "name": "02.12.2026 14:02",
     "notes": "Yeni: Ayarlar → Sağlık ve beslenme. Çölyak, favizm, vegan, alerji gibi tercihleri seçin; uygun olmayan ürünler Dolabım ve alışveriş listesinde kırmızı işaretlenir, menü önerileri de buna uyar. Ürünlerde 🔥 kalori işareti var. Besin değerleri ürün panelinde artık büyük bir kart."
-  },
-  {
-    "code": 482940,
-    "name": "02.12.2026 12:00",
-    "notes": "Yeni: Ürün panelinde 🥗 Besin değerleri — enerji, şeker, yağ, tuz için trafik ışığı, Nutri-Score ve etiketler (dokununca ne anlama geldiği yazar). Değeri olmayan üründe paketteki etiketin fotoğrafını çekip okutabilir ya da elle girebilirsiniz; eklediğiniz değerlerden aynı ürünü ekleyen herkes faydalanır."
   }
 ]

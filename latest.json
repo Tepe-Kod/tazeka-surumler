@@ -1,9 +1,9 @@
 {
-  "code": 506726,
-  "name": "19.12.2026 00:26",
-  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-506726.apk",
-  "sha256": "1d8d7416336411dcbaadc1d98e0ca7646ddebb571c2308ae736091d652f40130",
+  "code": 507256,
+  "name": "19.12.2026 09:16",
+  "url": "https://raw.githubusercontent.com/Tepe-Kod/tazeka-surumler/main/tazeka-507256.apk",
+  "sha256": "8444a94f477a76cd8a97e07e84d4e5be541aa02c9394991c97d821ba04373bcc",
   "size": 70282263,
-  "notes": "Sağlık uyarıları daha güvenli: ortak besin kayıtlarında alerjen silinemez, \"glutensiz\" gibi etiketleri yalnızca kaydı ekleyen ekleyebilir. Başka ailelerin girdiği etiketler yeşil işaret vermez; barkodlu üründe paket bilgisi Open Food Facts'ten okunur.",
-  "notes_en": "Safer health warnings: allergens can't be removed from shared nutrition records, and only the person who added a record can add labels like \"gluten-free\". Labels entered by other families don't give a green mark; for barcoded products, package info is read from Open Food Facts."
+  "notes": "Google ile giriş sorunu olursa artık nedeni ekranda yazıyor; çözmemize yardımcı olur.",
+  "notes_en": "If Google sign-in fails, the reason now shows on screen, which helps us fix it."
 }
