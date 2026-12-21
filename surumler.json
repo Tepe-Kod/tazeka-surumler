@@ -1,5 +1,11 @@
 [
   {
+    "code": 510780,
+    "name": "21.12.2026 20:00",
+    "notes": "Galaxy Watch: dört yuvarlağın hepsi açılır (süresi geçen, hazır yemek, ekmek), notlar, bugünün yemekleri, görevler ve gün sonu saatte; saatten sesle ekleme; her işlem ikinci dokunuşla geri alınır.",
+    "notes_en": "Galaxy Watch: all four circles open (expired, home-made food, bread), notes, today's meals, tasks and day end on the watch; add by voice from the watch; every action can be undone with a second tap."
+  },
+  {
     "code": 508089,
     "name": "19.12.2026 23:09",
     "notes": "Galaxy Watch: renkli özet kartları, saatten alışveriş listesi (dokun: alındı) ve kadran göstergesi. Küçük düzeltmeler.",
@@ -172,11 +178,5 @@
     "name": "05.12.2026 20:10",
     "notes": "Aile içi puan sistemi: puanlar, seviyeler, haftalık/aylık/yıllık yıldızlar, rozetler, ortak aile hedefi, aile ödülleri (Evim → Aile Puanları).",
     "notes_en": "Family points: points, levels, weekly/monthly/yearly stars, badges, a shared family goal and family rewards (My home → Family Points)."
-  },
-  {
-    "code": 487566,
-    "name": "05.12.2026 17:06",
-    "notes": "Avatar: Hesabım'dan kendinize bir portre seçin; üyelerde, notlarda ve geçmişte görünür.",
-    "notes_en": "Avatars: pick a portrait in My account; it shows in members, notes and history."
   }
 ]
