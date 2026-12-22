@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 21 December 2026
+Last updated: 22 December 2026 (security checks)
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -39,12 +39,15 @@ collected, why, and how it is protected.
 - **Photos:** photos you take to recognise products are sent to Google's Gemini
   service (Firebase AI Logic) for recognition. For some products (e.g. a pot
   dish) a small copy of the photo is stored with the item to recognise the
-  container when it is removed.
+  container when it is removed. In versions released after 22 December 2026,
+  the location and camera details inside a photo are removed on your phone
+  before the photo is sent or stored.
 - **Barcodes and product names:** scanned barcode numbers and product names
   you type in quick add or on the shopping list are searched in the Open Food
   Facts database to find the product's full name, image and (when you tap
   "Find nutrition facts") nutrition facts. Your name and account information
-  are not included in these searches.
+  are not included in these searches. The search may also go through TAZEKA's
+  server; Open Food Facts then does not see your phone's internet address.
 - **Nutrition facts:** when you enter a product's nutrition facts manually or
   photograph its nutrition label, the values (energy, protein, fat etc. per
   100 g), the product name, the barcode and a small copy of the label photo are
@@ -83,7 +86,7 @@ collected, why, and how it is protected.
   Google speech recognition service. TAZEKA does not store audio.
 - **Usage information:** when you last opened the app, the TAZEKA version on
   your phone and use of AI features (which feature, how long it took, whether
-  it succeeded). Photos, product names and text you write are not included in
+  it succeeded and, if a request was refused, a short reason). Photos, product names and text you write are not included in
   these records. Only TepeKod sees them, to monitor that the app works
   properly, find bugs and control costs. If you delete your account, these
   records remain as statistics without your name and email.
@@ -93,6 +96,15 @@ collected, why, and how it is protected.
   saved. E-mail addresses and phone numbers are removed from the description.
   Only TepeKod sees them, to find and fix problems. If you delete your
   account, these records are deleted too.
+- **Security checks:** Google Play Integrity (Firebase App Check) is used to
+  verify that the app is genuine and has not been modified. Integrity
+  information about your phone and the app is evaluated by Google; TAZEKA only
+  stores the result ("verified" or the name of the error) with your account. To
+  prevent abuse, the number of AI and product search requests made by your
+  account may be counted; these counters contain no text or photos and are
+  deleted automatically about 40 days after the last use. AI features can be
+  turned off for an account that uses the AI for other purposes; the date and a
+  short reason are then recorded.
 - **Smartwatch:** if you use the TAZEKA watch app (Wear OS), your kitchen
   summary, shopping list, expired items, home-made food, notes, today's meal
   plan and your tasks are sent from your phone directly to your watch.
@@ -122,11 +134,16 @@ collected, why, and how it is protected.
   requests) to improve its own products, and this content may be reviewed by
   Google staff. So please do not send photos with personal or sensitive
   information to the AI. TAZEKA does not send your name, email or home
-  information to Gemini. Details: Google Gemini API Additional Terms of Service.
+  information to Gemini; in versions released after 22 December 2026 the people
+  in the weekly menu are also sent only as "Person 1" and so on. In the future,
+  requests may go through TAZEKA's own server on Google Cloud (European Union);
+  the server does not store what you write or your photos. Details: Google Gemini API Additional Terms of Service.
 
 ## Services used
 
-- Google Firebase (sign-in, email verification, database, AI)
+- Google Firebase and Google Cloud (sign-in, email verification, database, AI,
+  server)
+- Google Play Integrity (verifying that the app is genuine)
 - Sign in with Google (if you choose to sign in with a Google account)
 - Google Play Billing and RevenueCat (Premium subscription)
 - Open Food Facts (product information, images and nutrition facts by barcode

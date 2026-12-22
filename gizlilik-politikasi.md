@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 21 Aralık 2026 (akıllı saat genişletildi)
+Son güncelleme: 22 Aralık 2026 (güvenlik denetimleri)
 
 [English version](privacy-policy.md)
 
@@ -38,12 +38,16 @@ ve nasıl korunduğunu anlatır.
 - **Fotoğraflar:** ürün tanımak için çektiğiniz fotoğraflar tanıma amacıyla
   Google'ın Gemini hizmetine (Firebase AI Logic) gönderilir. Bazı ürünlerde
   (ör. tencere yemeği) fotoğrafın küçük bir kopyası ürün kaydıyla saklanır;
-  ürünü çıkarırken kabı tanımak için kullanılır.
+  ürünü çıkarırken kabı tanımak için kullanılır. 22 Aralık 2026'dan sonraki
+  sürümlerde fotoğrafın içindeki konum ve çekim bilgileri, fotoğraf
+  gönderilmeden ve saklanmadan önce telefonunuzda silinir.
 - **Barkodlar ve ürün adları:** okutulan barkod numarası ve hızlı eklemede
   ya da alışveriş listesinde yazdığınız ürün adı, ürünün tam adını,
   görselini ve ("Besin değerlerini bul" dediğinizde) besin değerlerini bulmak
   için Open Food Facts veritabanında aranır. Bu aramaya
-  adınız ve hesap bilgileriniz eklenmez.
+  adınız ve hesap bilgileriniz eklenmez. Arama TAZEKA'nın sunucusu üzerinden
+  de yapılabilir; o zaman Open Food Facts telefonunuzun internet adresini
+  görmez.
 - **Besin değerleri:** bir ürünün besin değerlerini elle girdiğinizde ya da
   besin etiketinin fotoğrafını çektiğinizde, değerler (100 g'daki enerji,
   protein, yağ vb.), ürün adı, barkod ve etiket fotoğrafının küçük bir kopyası
@@ -80,8 +84,8 @@ ve nasıl korunduğunu anlatır.
   hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
 - **Kullanım bilgileri:** uygulamayı en son ne zaman açtığınız, telefonunuzdaki
   TAZEKA sürümü ve yapay zekâ özelliklerinin kullanımı (hangi özellik, ne
-  kadar sürdü, başarılı olup olmadığı). Fotoğraf, ürün adı ya da yazdığınız
-  metin bu kayıtlara girmez. Uygulamanın düzgün çalışmasını izlemek, hataları
+  kadar sürdü, başarılı olup olmadığı, istek geri çevrildiyse kısa nedeni).
+  Fotoğraf, ürün adı ya da yazdığınız metin bu kayıtlara girmez. Uygulamanın düzgün çalışmasını izlemek, hataları
   bulmak ve maliyeti kontrol etmek için yalnızca TepeKod görür. Hesabınızı
   silerseniz bu kayıtlar adınız ve e-postanız olmadan istatistik olarak kalır.
 - **Hata kayıtları:** uygulama bir hatayla karşılaşırsa (ör. Google ile giriş
@@ -89,6 +93,15 @@ ve nasıl korunduğunu anlatır.
   zamanı, TAZEKA sürümü ve hesabınız kaydedilir. E-posta ve telefon numarası
   gibi bilgiler açıklamadan ayıklanır. Yalnızca TepeKod görür; sorunları
   bulmak için kullanılır. Hesabınızı silerseniz bu kayıtlar da silinir.
+- **Güvenlik denetimi:** uygulamanın değiştirilmemiş ve gerçek olduğunu
+  doğrulamak için Google Play Integrity (Firebase App Check) kullanılır.
+  Telefonunuz ve uygulama hakkındaki bütünlük bilgisi Google tarafından
+  değerlendirilir; TAZEKA yalnızca sonucu ("doğrulandı" ya da hatanın adı)
+  hesabınızla saklar. Kötüye kullanımı önlemek için hesabınızın yaptığı yapay
+  zekâ ve ürün arama isteklerinin sayısı tutulabilir; bu sayaçlarda metin ya da
+  fotoğraf yoktur ve son kullanımdan yaklaşık 40 gün sonra kendiliğinden
+  silinir. Yapay zekâyı amacı dışında kullanan bir hesabın yapay zekâ
+  özellikleri kapatılabilir; bu durumda tarihi ve kısa nedeni kaydedilir.
 - **Akıllı saat:** TAZEKA saat uygulamasını (Wear OS) kullanıyorsanız mutfak
   özeti, alınacaklar listeniz, süresi geçen ürünler, hazır yemekler, notlar,
   bugünün yemek planı ve görevleriniz telefonunuzdan doğrudan saatinize
@@ -119,12 +132,17 @@ ve nasıl korunduğunu anlatır.
   ürün adı, tarif isteği) kendi ürünlerini geliştirmek için kullanabilir; bu
   içerik Google çalışanlarınca incelenebilir. Bu yüzden yapay zekâya kişisel ya
   da hassas bilgi içeren fotoğraf göndermeyin. TAZEKA adınızı, e-postanızı ve ev
-  bilgilerinizi Gemini'ye göndermez. Ayrıntılar: Google Gemini API Ek Hizmet
+  bilgilerinizi Gemini'ye göndermez; 22 Aralık 2026'dan sonraki sürümlerde
+  haftalık menüdeki kişilerin adı yerine de "Kişi 1" gibi bir sıra yazılır.
+  İstekler ileride TAZEKA'nın Google Cloud'daki kendi sunucusundan (Avrupa
+  Birliği) geçirilebilir; sunucu yazdıklarınızı ve fotoğraflarınızı saklamaz. Ayrıntılar: Google Gemini API Ek Hizmet
   Şartları.
 
 ## Kullanılan hizmetler
 
-- Google Firebase (giriş, e-posta doğrulama, veritabanı, yapay zekâ)
+- Google Firebase ve Google Cloud (giriş, e-posta doğrulama, veritabanı, yapay
+  zekâ, sunucu)
+- Google Play Integrity (uygulamanın gerçek olduğunun doğrulanması)
 - Google ile giriş (Google hesabıyla oturum açmayı seçerseniz)
 - Google Play Faturalandırma ve RevenueCat (Premium abonelik)
 - Open Food Facts (barkod ve ürün adıyla ürün bilgisi, görseli ve besin değerleri)
