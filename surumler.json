@@ -1,5 +1,11 @@
 [
   {
+    "code": 511997,
+    "name": "22.12.2026 16:17",
+    "notes": "Güvenlik: yapay zekâ istekleri yalnızca mutfak işleri için ve denetimden geçerek yapılır; fotoğraflardaki konum bilgisi telefonda silinir; menüdeki kişi adları yapay zekâya gitmez. Davet kodları 8 karakter oldu ve bir üye çıkınca yenilenir. Eski sürümde güncelleme ekranı.",
+    "notes_en": "Security: AI requests are checked and only used for kitchen tasks; location data is removed from photos on your phone; people's names in the menu are not sent to the AI. Invite codes are now 8 characters and are renewed when a member leaves. Outdated versions show an update screen."
+  },
+  {
     "code": 510780,
     "name": "21.12.2026 20:00",
     "notes": "Galaxy Watch: dört yuvarlağın hepsi açılır (süresi geçen, hazır yemek, ekmek), notlar, bugünün yemekleri, görevler ve gün sonu saatte; saatten sesle ekleme; her işlem ikinci dokunuşla geri alınır.",
@@ -172,11 +178,5 @@
     "name": "05.12.2026 21:17",
     "notes": "Aile Puanları: üyeye dokununca son 7 günün puan özeti; sayfanın altı artık görünüyor.",
     "notes_en": "Family Points: tap a member to see their last 7 days; the bottom of the page is no longer hidden."
-  },
-  {
-    "code": 487750,
-    "name": "05.12.2026 20:10",
-    "notes": "Aile içi puan sistemi: puanlar, seviyeler, haftalık/aylık/yıllık yıldızlar, rozetler, ortak aile hedefi, aile ödülleri (Evim → Aile Puanları).",
-    "notes_en": "Family points: points, levels, weekly/monthly/yearly stars, badges, a shared family goal and family rewards (My home → Family Points)."
   }
 ]
