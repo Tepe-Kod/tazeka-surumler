@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 22 Aralık 2026 (güvenlik denetimleri)
+Son güncelleme: 23 Aralık 2026 (mutfak harcaması, paylaşarak ekleme)
 
 [English version](privacy-policy.md)
 
@@ -28,6 +28,20 @@ ve nasıl korunduğunu anlatır.
   listesi, yemek planı, işlem geçmişi, ev üyeleri arasındaki bildirimler ve
   Hesabım'da seçtiğiniz avatar (uygulamadaki hazır resimlerden birinin
   numarası; fotoğraf değildir). Yalnızca aynı evin üyeleri görebilir.
+- **Mutfak harcaması (isteğe bağlı):** market fişi okuttuğunuzda fişten okunan
+  ürün adları, tutarları, fişin toplamı ve tarihi; elle eklediğiniz harcamada
+  yazdığınız tutar, gün ve açıklama evinizin kaydında tutulur. Yalnızca aynı evin
+  üyeleri görür; aylık toplamı ve çöpe giden ürünlerin yaklaşık tutarını göstermek
+  için kullanılır. Fişin fotoğrafı saklanmaz; mağaza, kart ve müşteri bilgisi
+  kaydedilmez. Eklemeden önce kapatabilir, eklediğinizi istediğiniz zaman
+  silebilirsiniz.
+- **Paylaşarak ekleme (isteğe bağlı):** başka bir uygulamadan (ör. WhatsApp)
+  "Paylaş → TAZEKA" ile gönderdiğiniz yazı, fotoğraf ya da PDF yalnızca o an
+  gönderdiğiniz içeriktir; TAZEKA mesajlarınıza ya da dosyalarınıza kendiliğinden
+  erişmez. Yazı telefonunuzda ürünlere ayrılır; "yapay zekâ düzeltsin" derseniz
+  ya da fotoğraf/PDF okutursanız içerik aşağıda anlatılan yapay zekâ hizmetine
+  gönderilir. Yalnızca sizin onayladığınız ürünler evinize kaydedilir; mesajın
+  metni ve dosyanın kendisi saklanmaz.
 - **Aile puanları:** puan sistemi açıksa uygulamada yaptığınız işlemlerin
   sayıları (ör. bugün kaç ürün eklediğiniz), puanınız, seviyeniz, rozetleriniz
   ve evin yıldızları evinizin kaydında tutulur. Yalnızca aynı evin üyeleri

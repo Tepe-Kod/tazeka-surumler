@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 22 December 2026 (security checks)
+Last updated: 23 December 2026 (kitchen spending, adding by sharing)
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -28,6 +28,20 @@ collected, why, and how it is protected.
   list, meal plan, activity history, notifications between home members and
   the avatar you pick in My account (the number of one of the app's built-in
   pictures; not a photo). Only members of the same home can see them.
+- **Kitchen spending (optional):** when you scan a grocery receipt, the product
+  names, their prices, the receipt total and its date; when you add spending by
+  hand, the amount, day and note you enter. These are kept in your home's record
+  and only members of the same home can see them. They are used to show the
+  monthly total and the approximate cost of food you throw away. The photo of the
+  receipt is not stored; store, card and customer details are not recorded. You can
+  turn this off before saving, and delete what you added at any time.
+- **Adding by sharing (optional):** the text, photo or PDF you send from another
+  app (e.g. WhatsApp) with "Share → TAZEKA" is only what you send at that moment;
+  TAZEKA never accesses your messages or files by itself. Text is split into
+  products on your phone; if you tap "let AI fix it", or have a photo/PDF read, the
+  content is sent to the AI service described below. Only the products you approve
+  are saved to your home; the text of the message and the file itself are not
+  stored.
 - **Family points:** if the points system is on, counts of what you do in the
   app (e.g. how many items you added today), your points, level, badges and
   the home's stars are kept in your home's record. Only members of the same
