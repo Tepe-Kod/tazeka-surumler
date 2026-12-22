@@ -152,6 +152,16 @@ collected, why, and how it is protected.
   verifies the subscription there. In the homes
   covered by the subscription, the subscriber's name, pack and end date are
   visible. Homes' trial period and weekly AI use count are also recorded.
+- **Friend invites:** if you open the "Invite a friend" screen, your account
+  gets an invite code. When a code is used, the account and home that used it,
+  the inviting account and the date are recorded; the gift is added after
+  checking that the invited home has been used for a few days (the number of
+  actions in that home). The inviter is not shown who used the code. If the app
+  was installed from Google Play through an invite link, the code is read from
+  Play's install source information. You choose whom to send the invite message
+  to; your contacts are not read. These records are only used to prevent abuse
+  and to add the gift; they are deleted with your account or about 13 months
+  after last use.
 
 - **AI and Google:** AI features use the free tier of Google's Gemini service.
   Google may use content sent to this tier (photos, product names, recipe

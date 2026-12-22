@@ -150,6 +150,16 @@ ve nasıl korunduğunu anlatır.
   doğrular. Aboneliğin kapsadığı evlerde abone olan
   kişinin adı, paketi ve bitiş tarihi görünür. Evlerin deneme süresi ve
   haftalık yapay zekâ hakkı sayısı da kaydedilir.
+- **Arkadaş daveti:** "Arkadaşını davet et" ekranını açarsanız hesabınıza bir
+  davet kodu verilir. Bir kod kullanıldığında kodu kullanan hesap ve ev, davet
+  eden hesap ve tarih kaydedilir; hediye, davet edilen evin birkaç gün
+  kullanıldığı (o evdeki işlem sayısı) denetlenerek eklenir. Kodu kimin
+  kullandığı davet edene gösterilmez. Uygulama Google Play'den davet
+  bağlantısıyla kurulduysa kod, Play'in yükleme kaynağı bilgisinden okunur.
+  Paylaştığınız davet mesajını kime göndereceğinizi siz seçersiniz; rehberiniz
+  okunmaz. Bu kayıtlar yalnızca kötüye kullanımı önlemek ve hediyeyi eklemek
+  içindir; hesabınız silinince ya da son kullanımdan yaklaşık 13 ay sonra
+  silinir.
 
 - **Yapay zekâ ve Google:** yapay zekâ özellikleri Google'ın Gemini hizmetinin
   ücretsiz katmanını kullanır. Google, bu katmana gönderilen içeriği (fotoğraf,
