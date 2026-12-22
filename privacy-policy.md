@@ -125,7 +125,8 @@ collected, why, and how it is protected.
 - **Subscription information:** if you buy Premium, payment is made through
   Google Play; your card details never reach TAZEKA or TepeKod. To verify that
   the subscription is valid, the purchase record (which pack, start and end
-  date) is kept with your account ID at the RevenueCat service. In the homes
+  date) is kept with your account ID at the RevenueCat service; TAZEKA's server
+  verifies the subscription there. In the homes
   covered by the subscription, the subscriber's name, pack and end date are
   visible. Homes' trial period and weekly AI use count are also recorded.
 
@@ -135,14 +136,14 @@ collected, why, and how it is protected.
   Google staff. So please do not send photos with personal or sensitive
   information to the AI. TAZEKA does not send your name, email or home
   information to Gemini; in versions released after 22 December 2026 the people
-  in the weekly menu are also sent only as "Person 1" and so on. In the future,
-  requests may go through TAZEKA's own server on Google Cloud (European Union);
-  the server does not store what you write or your photos. Details: Google Gemini API Additional Terms of Service.
+  in the weekly menu are also sent only as "Person 1" and so on. Requests
+  may go through TAZEKA's server running on Cloudflare; it checks the request,
+  passes it on to Gemini and does not store what you write or your photos. Details: Google Gemini API Additional Terms of Service.
 
 ## Services used
 
-- Google Firebase and Google Cloud (sign-in, email verification, database, AI,
-  server)
+- Google Firebase (sign-in, email verification, database, AI)
+- Cloudflare (TAZEKA's server: checking and passing on requests)
 - Google Play Integrity (verifying that the app is genuine)
 - Sign in with Google (if you choose to sign in with a Google account)
 - Google Play Billing and RevenueCat (Premium subscription)

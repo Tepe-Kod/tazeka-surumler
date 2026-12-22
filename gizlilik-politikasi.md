@@ -123,7 +123,8 @@ ve nasıl korunduğunu anlatır.
   üzerinden yapılır; kart bilgileriniz TAZEKA'ya ya da TepeKod'a ulaşmaz.
   Aboneliğin geçerli olup olmadığını doğrulamak için satın alma kaydı
   (hangi paket, başlangıç ve bitiş tarihi) hesap kimliğinizle birlikte
-  RevenueCat hizmetinde tutulur. Aboneliğin kapsadığı evlerde abone olan
+  RevenueCat hizmetinde tutulur; TAZEKA'nın sunucusu aboneliği buradan
+  doğrular. Aboneliğin kapsadığı evlerde abone olan
   kişinin adı, paketi ve bitiş tarihi görünür. Evlerin deneme süresi ve
   haftalık yapay zekâ hakkı sayısı da kaydedilir.
 
@@ -134,14 +135,15 @@ ve nasıl korunduğunu anlatır.
   da hassas bilgi içeren fotoğraf göndermeyin. TAZEKA adınızı, e-postanızı ve ev
   bilgilerinizi Gemini'ye göndermez; 22 Aralık 2026'dan sonraki sürümlerde
   haftalık menüdeki kişilerin adı yerine de "Kişi 1" gibi bir sıra yazılır.
-  İstekler ileride TAZEKA'nın Google Cloud'daki kendi sunucusundan (Avrupa
-  Birliği) geçirilebilir; sunucu yazdıklarınızı ve fotoğraflarınızı saklamaz. Ayrıntılar: Google Gemini API Ek Hizmet
+  İstekler TAZEKA'nın Cloudflare üzerinde çalışan sunucusundan geçebilir;
+  sunucu isteği denetler, Gemini'ye iletir ve yazdıklarınızı ya da
+  fotoğraflarınızı saklamaz. Ayrıntılar: Google Gemini API Ek Hizmet
   Şartları.
 
 ## Kullanılan hizmetler
 
-- Google Firebase ve Google Cloud (giriş, e-posta doğrulama, veritabanı, yapay
-  zekâ, sunucu)
+- Google Firebase (giriş, e-posta doğrulama, veritabanı, yapay zekâ)
+- Cloudflare (TAZEKA'nın sunucusu: isteklerin denetlenmesi ve iletilmesi)
 - Google Play Integrity (uygulamanın gerçek olduğunun doğrulanması)
 - Google ile giriş (Google hesabıyla oturum açmayı seçerseniz)
 - Google Play Faturalandırma ve RevenueCat (Premium abonelik)
