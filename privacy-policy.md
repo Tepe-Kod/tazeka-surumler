@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 23 December 2026 (kitchen spending, adding by sharing)
+Last updated: 23 December 2026 (kitchen spending, adding by sharing, Ramadan mode)
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -42,6 +42,9 @@ collected, why, and how it is protected.
   content is sent to the AI service described below. Only the products you approve
   are saved to your home; the text of the message and the file itself are not
   stored.
+- **Ramadan mode (optional):** if you turn it on, or say "not this year", only
+  that choice is kept in your home's record; it changes the meal names in the menu
+  and the meal ideas. The app does not ask or record who is fasting.
 - **Family points:** if the points system is on, counts of what you do in the
   app (e.g. how many items you added today), your points, level, badges and
   the home's stars are kept in your home's record. Only members of the same

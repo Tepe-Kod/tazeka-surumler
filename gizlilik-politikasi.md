@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 23 Aralık 2026 (mutfak harcaması, paylaşarak ekleme)
+Son güncelleme: 23 Aralık 2026 (mutfak harcaması, paylaşarak ekleme, Ramazan modu)
 
 [English version](privacy-policy.md)
 
@@ -42,6 +42,9 @@ ve nasıl korunduğunu anlatır.
   ya da fotoğraf/PDF okutursanız içerik aşağıda anlatılan yapay zekâ hizmetine
   gönderilir. Yalnızca sizin onayladığınız ürünler evinize kaydedilir; mesajın
   metni ve dosyanın kendisi saklanmaz.
+- **Ramazan modu (isteğe bağlı):** açarsanız ya da "bu yıl istemiyorum"
+  derseniz yalnızca bu seçim evinizin kaydında tutulur; menüdeki öğün adlarını
+  ve yemek önerilerini değiştirir. Kimin oruç tuttuğu sorulmaz ve kaydedilmez.
 - **Aile puanları:** puan sistemi açıksa uygulamada yaptığınız işlemlerin
   sayıları (ör. bugün kaç ürün eklediğiniz), puanınız, seviyeniz, rozetleriniz
   ve evin yıldızları evinizin kaydında tutulur. Yalnızca aynı evin üyeleri
