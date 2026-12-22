@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 23 December 2026 (kitchen spending, adding by sharing, Ramadan mode)
+Last updated: 23 December 2026 (kitchen spending, adding by sharing, Ramadan mode, guest table)
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -45,6 +45,12 @@ collected, why, and how it is protected.
 - **Ramadan mode (optional):** if you turn it on, or say "not this year", only
   that choice is kept in your home's record; it changes the meal names in the menu
   and the meal ideas. The app does not ask or record who is fasting.
+- **Guest table (optional):** when you plan a table, the number of people, the
+  day, the allergy or diet types you select and your wish are sent, together
+  with the products in your pantry, to the AI service described below. The app
+  does not ask for a guest's name or who the allergy belongs to. The planned
+  table stays only on that phone; it is deleted when the day has passed, when
+  you remove it, or when you sign out.
 - **Family points:** if the points system is on, counts of what you do in the
   app (e.g. how many items you added today), your points, level, badges and
   the home's stars are kept in your home's record. Only members of the same
