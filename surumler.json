@@ -1,5 +1,11 @@
 [
   {
+    "code": 512662,
+    "name": "23.12.2026 03:22",
+    "notes": "Yeni görünüm: 18 tema, üç boyutlu resimler, yeni geçişler ve 8 ses teması (çocuklara kedicik, süper domates, dinozor, uzay). Mutfak harcaması: fişteki fiyatlar ve israfın TL karşılığı. Bitmek üzere olan ürünleri önceden haber verir. WhatsApp ya da tarayıcıdan paylaşarak listeye ekleme. Ramazan modu ve misafir sofrası. Arkadaşını davet et: iki eve de Premium günleri. Paket değiştirme.",
+    "notes_en": "New look: 18 themes, 3D pictures, smoother transitions and 8 sound themes (kitten, super tomato, dinosaur and space for kids). Kitchen spending: prices from receipts and what waste costs you. Tells you before something runs out. Add to the list by sharing from WhatsApp or the browser. Ramadan mode and guest table. Invite a friend: Premium days for both homes. Change your plan."
+  },
+  {
     "code": 511997,
     "name": "22.12.2026 16:17",
     "notes": "Güvenlik: yapay zekâ istekleri yalnızca mutfak işleri için ve denetimden geçerek yapılır; fotoğraflardaki konum bilgisi telefonda silinir; menüdeki kişi adları yapay zekâya gitmez. Davet kodları 8 karakter oldu ve bir üye çıkınca yenilenir. Eski sürümde güncelleme ekranı.",
@@ -172,11 +178,5 @@
     "name": "05.12.2026 21:53",
     "notes": "Aile Puanları yenilendi: seviye halkası, simgeli açıklamalar, seviye yolu, rozetler. Puan ve kutlama sesleri. Başkası sildiğinde puan düşer.",
     "notes_en": "Family Points redesigned: level ring, visual guide, level road, badges. Point and celebration sounds. Points drop when someone else deletes your item."
-  },
-  {
-    "code": 487817,
-    "name": "05.12.2026 21:17",
-    "notes": "Aile Puanları: üyeye dokununca son 7 günün puan özeti; sayfanın altı artık görünüyor.",
-    "notes_en": "Family Points: tap a member to see their last 7 days; the bottom of the page is no longer hidden."
   }
 ]
