@@ -1,5 +1,11 @@
 [
   {
+    "code": 513732,
+    "name": "23.12.2026 21:12",
+    "notes": "Yapay zekâ daha az hata verir: yoğunlukta başka modele geçer, bağlantı koparsa yeniden dener. Hatada yapay zekâ hakkı gitmez. Yapay zekâ düğmelerinde evin kalan hakkı yazar (örneğin 89/150). Yemek Planı'nda yazdığınız malzeme (örneğin ıspanak) öneride dikkate alınır; \"Fikir ver\" artık yalnızca dolaba bakmaz.",
+    "notes_en": "AI fails less often: it switches to another model when busy and retries if the connection drops. Errors no longer use up AI credits. AI buttons show your home's remaining credits (such as 89/150). In the Meal Plan, the ingredient you type (such as spinach) is used for suggestions; \"Give ideas\" no longer depends on your fridge."
+  },
+  {
     "code": 513575,
     "name": "23.12.2026 18:35",
     "notes": "Yemek Öner yenilendi: lezzetli olsun, birkaç eksik olabilir, dolaptakilerle ya da bitmesi yakın olanlar. Malzeme yazınca (örneğin ıspanak) o malzemeyle üç farklı yemek önerir; isteği boş da bırakabilirsiniz.",
@@ -172,11 +178,5 @@
     "name": "06.12.2026 08:45",
     "notes": "Ev görevleri: ev sahibi görev verir, yapan Yaptım der, onaylanınca puan kazanır (Aile Puanları → Görevler).",
     "notes_en": "Home tasks: the owner sets tasks, whoever does one taps Done and earns points once approved (Family Points → Tasks)."
-  },
-  {
-    "code": 487902,
-    "name": "05.12.2026 22:42",
-    "notes": "Ev sahibi her üye için yapay zekâ özelliklerini açıp kapatabilir (Evim → Aile ve davet kodu → üyeye dokun). Ödüllere süre, kişi sınırı ve Verildi işareti.",
-    "notes_en": "The home owner can turn AI features on or off per member (My home → Family and invite code → tap a member). Rewards get a time limit, a winner limit and a Given mark."
   }
 ]
