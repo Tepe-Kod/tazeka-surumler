@@ -1,5 +1,11 @@
 [
   {
+    "code": 513803,
+    "name": "23.12.2026 22:23",
+    "notes": "Yapay zekâ bağlantısında küçük bir düzeltme.",
+    "notes_en": "A small fix to the AI connection."
+  },
+  {
     "code": 513732,
     "name": "23.12.2026 21:12",
     "notes": "Yapay zekâ daha az hata verir: yoğunlukta başka modele geçer, bağlantı koparsa yeniden dener. Hatada yapay zekâ hakkı gitmez. Yapay zekâ düğmelerinde evin kalan hakkı yazar (örneğin 89/150). Yemek Planı'nda yazdığınız malzeme (örneğin ıspanak) öneride dikkate alınır; \"Fikir ver\" artık yalnızca dolaba bakmaz.",
@@ -172,11 +178,5 @@
     "name": "06.12.2026 09:45",
     "notes": "Görevler yenilendi: görev ekleme ekranı, kabul/ret, düzenleme, ana sayfada görev kartı, bildirimler. Ev sahibi başka üyelere görev verme izni verebilir.",
     "notes_en": "Tasks refreshed: new add-task screen, accept/decline, editing, a task card on the home screen and notifications. The owner can let other members give tasks."
-  },
-  {
-    "code": 488505,
-    "name": "06.12.2026 08:45",
-    "notes": "Ev görevleri: ev sahibi görev verir, yapan Yaptım der, onaylanınca puan kazanır (Aile Puanları → Görevler).",
-    "notes_en": "Home tasks: the owner sets tasks, whoever does one taps Done and earns points once approved (Family Points → Tasks)."
   }
 ]
