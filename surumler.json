@@ -1,5 +1,11 @@
 [
   {
+    "code": 513575,
+    "name": "23.12.2026 18:35",
+    "notes": "Yemek Öner yenilendi: lezzetli olsun, birkaç eksik olabilir, dolaptakilerle ya da bitmesi yakın olanlar. Malzeme yazınca (örneğin ıspanak) o malzemeyle üç farklı yemek önerir; isteği boş da bırakabilirsiniz.",
+    "notes_en": "Meal suggestions renewed: tasty, a few things missing is OK, only what you have, or use up soon. Type an ingredient (such as spinach) to get three different dishes with it; you can also leave the request empty."
+  },
+  {
     "code": 512935,
     "name": "23.12.2026 07:55",
     "notes": "Yeni görünüm: 18 tema, üç boyutlu resimler, yeni geçişler ve 8 ses teması (çocuklara kedicik, süper domates, dinozor, uzay). Mutfak harcaması: fişteki fiyatlar ve israfın TL karşılığı. Bitmek üzere olan ürünleri önceden haber verir. WhatsApp ya da tarayıcıdan paylaşarak listeye ekleme. Ramazan modu ve misafir sofrası. Arkadaşını davet et: iki eve de Premium günleri. Paket değiştirme.",
@@ -172,11 +178,5 @@
     "name": "05.12.2026 22:42",
     "notes": "Ev sahibi her üye için yapay zekâ özelliklerini açıp kapatabilir (Evim → Aile ve davet kodu → üyeye dokun). Ödüllere süre, kişi sınırı ve Verildi işareti.",
     "notes_en": "The home owner can turn AI features on or off per member (My home → Family and invite code → tap a member). Rewards get a time limit, a winner limit and a Given mark."
-  },
-  {
-    "code": 487853,
-    "name": "05.12.2026 21:53",
-    "notes": "Aile Puanları yenilendi: seviye halkası, simgeli açıklamalar, seviye yolu, rozetler. Puan ve kutlama sesleri. Başkası sildiğinde puan düşer.",
-    "notes_en": "Family Points redesigned: level ring, visual guide, level road, badges. Point and celebration sounds. Points drop when someone else deletes your item."
   }
 ]
