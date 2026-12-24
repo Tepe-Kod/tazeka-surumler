@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 23 Aralık 2026 (mutfak harcaması, paylaşarak ekleme, Ramazan modu, misafir sofrası)
+Son güncelleme: 24 Aralık 2026 (asistana sorulan sorular)
 
 [English version](privacy-policy.md)
 
@@ -51,6 +51,16 @@ ve nasıl korunduğunu anlatır.
   Misafirin adı ya da alerjinin kime ait olduğu sorulmaz. Kurulan sofra
   yalnızca o telefonda durur; günü geçince, siz kaldırınca ya da hesaptan
   çıkınca silinir.
+- **Asistana sorduklarınız (isteğe bağlı):** asistana söylediğiniz işler ve
+  evinizle ilgili sorular ("süt var mı?") telefonunuzda çözülür, yapay zekâya
+  gönderilmez. Telefonun yanıtlayamadığı bir soru (ör. "pilav nasıl yapılır?")
+  yalnızca siz "Yapay zekâya sor" derseniz aşağıda anlatılan yapay zekâ
+  hizmetine gönderilir. Soruyla birlikte aynı sohbette yapay zekâya daha önce
+  sorduklarınız ve cevapları, dolabınızdaki ürünler, alışveriş listeniz, bugünün
+  ve yarının yemek planı, evdeki kişi sayısı ve varsa sağlık tercihleriniz
+  gider. Kimin sorduğu, harcamalarınız ve görevleriniz gönderilmez. Sohbet
+  kaydedilmez. Sesle sorarsanız cevabı telefonunuzun kendi metin okuma hizmeti
+  seslendirir; bunu kapatabilirsiniz.
 - **Aile puanları:** puan sistemi açıksa uygulamada yaptığınız işlemlerin
   sayıları (ör. bugün kaç ürün eklediğiniz), puanınız, seviyeniz, rozetleriniz
   ve evin yıldızları evinizin kaydında tutulur. Yalnızca aynı evin üyeleri
@@ -87,7 +97,8 @@ ve nasıl korunduğunu anlatır.
   alerji) ve isteğe bağlı olarak kimin için olduğu evinizin kaydında saklanır.
   Yalnızca evinizin üyeleri görür; başka kullanıcılara ve ortak besin
   veritabanına gönderilmez. Bu tercihler, yemek önerisi ve haftalık menü
-  hazırlanırken Google'ın Gemini hizmetine kişi adı olmadan gönderilir.
+  hazırlanırken ya da asistan sorunuzu yapay zekâya sorarken Google'ın Gemini
+  hizmetine kişi adı olmadan gönderilir.
   "Dolabımı kontrol et" dediğinizde dolaptaki ve listedeki ürün adları
   içeriklerinin tahmini için Gemini'ye gönderilir. Ürünlerin kalorisi ve
   içeriği için barkod numaraları Open Food Facts'te aranır. Uyarılar paket
@@ -103,8 +114,8 @@ ve nasıl korunduğunu anlatır.
 - **Dil tercihi:** seçtiğiniz uygulama dili (Türkçe ya da İngilizce)
   telefonunuzda ve hesap kaydınızda saklanır. Yapay zekâ cevapları bu dilde
   istenir.
-- **Ses:** sesle ekleme ve sesle yazma, telefonunuzun Google ses tanıma
-  hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
+- **Ses:** sesle ekleme, sesle yazma ve asistana söyledikleriniz,
+  telefonunuzun Google ses tanıma hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
 - **Kullanım bilgileri:** uygulamayı en son ne zaman açtığınız, telefonunuzdaki
   TAZEKA sürümü ve yapay zekâ özelliklerinin kullanımı (hangi özellik, ne
   kadar sürdü, başarılı olup olmadığı, istek geri çevrildiyse kısa nedeni).
@@ -163,9 +174,10 @@ ve nasıl korunduğunu anlatır.
 
 - **Yapay zekâ ve Google:** yapay zekâ özellikleri Google'ın Gemini hizmetinin
   ücretsiz katmanını kullanır. Google, bu katmana gönderilen içeriği (fotoğraf,
-  ürün adı, tarif isteği) kendi ürünlerini geliştirmek için kullanabilir; bu
-  içerik Google çalışanlarınca incelenebilir. Bu yüzden yapay zekâya kişisel ya
-  da hassas bilgi içeren fotoğraf göndermeyin. TAZEKA adınızı, e-postanızı ve ev
+  ürün adı, tarif isteği, asistana sorduğunuz soru) kendi ürünlerini geliştirmek
+  için kullanabilir; bu içerik Google çalışanlarınca incelenebilir. Bu yüzden
+  yapay zekâya kişisel ya da hassas bilgi içeren fotoğraf ya da yazı
+  göndermeyin. TAZEKA adınızı, e-postanızı ve ev
   bilgilerinizi Gemini'ye göndermez; 22 Aralık 2026'dan sonraki sürümlerde
   haftalık menüdeki kişilerin adı yerine de "Kişi 1" gibi bir sıra yazılır.
   İstekler TAZEKA'nın Cloudflare üzerinde çalışan sunucusundan geçebilir;

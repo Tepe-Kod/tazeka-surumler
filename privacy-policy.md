@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 23 December 2026 (kitchen spending, adding by sharing, Ramadan mode, guest table)
+Last updated: 24 December 2026 (questions you ask the assistant)
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -51,6 +51,16 @@ collected, why, and how it is protected.
   does not ask for a guest's name or who the allergy belongs to. The planned
   table stays only on that phone; it is deleted when the day has passed, when
   you remove it, or when you sign out.
+- **What you ask the assistant (optional):** the tasks you give the assistant and
+  questions about your home ("do we have milk?") are worked out on your phone and
+  are not sent to AI. A question your phone can't answer (e.g. "how do I cook
+  rice?") is sent to the AI service described below only if you tap "Ask the
+  AI". It is sent together with what you already asked the AI in the same chat and its
+  answers, the products in your pantry, your shopping list, today's and
+  tomorrow's meal plan, the number of people in your home and your health
+  preferences, if any. Who is asking, your spending and your tasks are not sent.
+  The chat is not saved. If you ask by voice, your phone's own text-to-speech
+  service reads the answer aloud; you can turn this off.
 - **Family points:** if the points system is on, counts of what you do in the
   app (e.g. how many items you added today), your points, level, badges and
   the home's stars are kept in your home's record. Only members of the same
@@ -88,7 +98,7 @@ collected, why, and how it is protected.
   home's record. Only your home's members see them; they are not sent to other
   users or to the shared nutrition database. These preferences are sent to
   Google's Gemini service without people's names when meal suggestions and the
-  weekly menu are prepared. When you tap "Check my pantry", the names of the
+  weekly menu are prepared or when the assistant asks the AI your question. When you tap "Check my pantry", the names of the
   products in your pantry and list are sent to Gemini to estimate their
   ingredients. Barcode numbers are searched in Open Food Facts for calories and
   ingredients. Warnings are based on package information, product names and AI
@@ -105,8 +115,8 @@ collected, why, and how it is protected.
 - **Language preference:** the app language you choose (Turkish or English) is
   stored on your phone and in your account record. AI answers are requested in
   this language.
-- **Voice:** voice add and dictation are converted to text by your phone's
-  Google speech recognition service. TAZEKA does not store audio.
+- **Voice:** voice add, dictation and what you say to the assistant are
+  converted to text by your phone's Google speech recognition service. TAZEKA does not store audio.
 - **Usage information:** when you last opened the app, the TAZEKA version on
   your phone and use of AI features (which feature, how long it took, whether
   it succeeded and, if a request was refused, a short reason). Photos, product names and text you write are not included in
@@ -165,9 +175,9 @@ collected, why, and how it is protected.
 
 - **AI and Google:** AI features use the free tier of Google's Gemini service.
   Google may use content sent to this tier (photos, product names, recipe
-  requests) to improve its own products, and this content may be reviewed by
-  Google staff. So please do not send photos with personal or sensitive
-  information to the AI. TAZEKA does not send your name, email or home
+  requests, questions you ask the assistant) to improve its own products, and
+  this content may be reviewed by Google staff. So please do not send photos or
+  text with personal or sensitive information to the AI. TAZEKA does not send your name, email or home
   information to Gemini; in versions released after 22 December 2026 the people
   in the weekly menu are also sent only as "Person 1" and so on. Requests
   may go through TAZEKA's server running on Cloudflare; it checks the request,
