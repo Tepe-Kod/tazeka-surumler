@@ -1,5 +1,11 @@
 [
   {
+    "code": 514594,
+    "name": "24.12.2026 11:34",
+    "notes": "Asistan Taze geldi: ana sayfanın üstündeki karaktere dokunun, yazın ya da söyleyin. \"2 yumurta ekle\", \"Ekmek bitti\" gibi işleri yapar; \"Süt var mı?\", \"Ne bozulacak?\" gibi soruları yapay zekâ hakkı harcamadan cevaplar. Bilemediği soruyu isterseniz yapay zekâya sorar (soru başına 1 hak). Sesle sorarsanız sesle cevap verir. Yemek Öner'de tarifi menüye eklemeden inceleyebilirsiniz. Yılbaşı ve bayram gibi dönemlerde özel efektler görebilirsiniz; Tema ekranından kapatılır.",
+    "notes_en": "Meet Taze, your assistant: tap the character at the top of the home screen, then type or speak. It does things like \"Add 2 eggs\" or \"Bread is finished\" and answers questions like \"Do we have milk?\" or \"What will spoil?\" without using AI credits. If it doesn't know, it can ask the AI if you want (1 credit per question). Ask by voice and it answers aloud. In Suggest a Meal you can read a recipe without adding it to the menu. You may see special effects at times like New Year and holidays; turn them off on the Theme screen."
+  },
+  {
     "code": 513803,
     "name": "23.12.2026 22:23",
     "notes": "Yapay zekâ bağlantısında küçük bir düzeltme.",
@@ -172,11 +178,5 @@
     "name": "06.12.2026 11:26",
     "notes": "Güncelleme düzeltmesi: dosya bozuk inerse uygulama baştan indirir; Baştan indir ve Tarayıcıda indir düğmeleri.",
     "notes_en": "Update fix: if the download is damaged the app downloads again; Download again and Download in browser buttons."
-  },
-  {
-    "code": 488565,
-    "name": "06.12.2026 09:45",
-    "notes": "Görevler yenilendi: görev ekleme ekranı, kabul/ret, düzenleme, ana sayfada görev kartı, bildirimler. Ev sahibi başka üyelere görev verme izni verebilir.",
-    "notes_en": "Tasks refreshed: new add-task screen, accept/decline, editing, a task card on the home screen and notifications. The owner can let other members give tasks."
   }
 ]
