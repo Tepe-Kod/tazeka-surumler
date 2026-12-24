@@ -1,6 +1,6 @@
 # TAZEKA Privacy Policy
 
-Last updated: 24 December 2026 (questions you ask the assistant)
+Last updated: 24 December 2026 (questions you ask the assistant, iPhone)
 
 [Türkçe sürüm](gizlilik-politikasi.md)
 
@@ -116,7 +116,8 @@ collected, why, and how it is protected.
   stored on your phone and in your account record. AI answers are requested in
   this language.
 - **Voice:** voice add, dictation and what you say to the assistant are
-  converted to text by your phone's Google speech recognition service. TAZEKA does not store audio.
+  converted to text by your phone's speech recognition service (Google on
+  Android, Apple on iPhone). TAZEKA does not store audio.
 - **Usage information:** when you last opened the app, the TAZEKA version on
   your phone and use of AI features (which feature, how long it took, whether
   it succeeded and, if a request was refused, a short reason). Photos, product names and text you write are not included in
@@ -137,7 +138,10 @@ collected, why, and how it is protected.
   account may be counted; these counters contain no text or photos and are
   deleted automatically about 40 days after the last use. AI features can be
   turned off for an account that uses the AI for other purposes; the date and a
-  short reason are then recorded.
+  short reason are then recorded. On phones where this check is not possible
+  (e.g. iPhone), AI features are only available to accounts TepeKod has allowed;
+  the date and a short reason for this permission are also recorded with the
+  account ID.
 - **Smartwatch:** if you use the TAZEKA watch app (Wear OS), your kitchen
   summary, shopping list, expired items, home-made food, notes, today's meal
   plan and your tasks are sent from your phone directly to your watch.

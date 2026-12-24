@@ -1,6 +1,6 @@
 # TAZEKA Gizlilik Politikası
 
-Son güncelleme: 24 Aralık 2026 (asistana sorulan sorular)
+Son güncelleme: 24 Aralık 2026 (asistana sorulan sorular, iPhone)
 
 [English version](privacy-policy.md)
 
@@ -115,7 +115,8 @@ ve nasıl korunduğunu anlatır.
   telefonunuzda ve hesap kaydınızda saklanır. Yapay zekâ cevapları bu dilde
   istenir.
 - **Ses:** sesle ekleme, sesle yazma ve asistana söyledikleriniz,
-  telefonunuzun Google ses tanıma hizmetiyle yazıya çevrilir. TAZEKA ses kaydı saklamaz.
+  telefonunuzun ses tanıma hizmetiyle (Android'de Google, iPhone'da Apple)
+  yazıya çevrilir. TAZEKA ses kaydı saklamaz.
 - **Kullanım bilgileri:** uygulamayı en son ne zaman açtığınız, telefonunuzdaki
   TAZEKA sürümü ve yapay zekâ özelliklerinin kullanımı (hangi özellik, ne
   kadar sürdü, başarılı olup olmadığı, istek geri çevrildiyse kısa nedeni).
@@ -136,6 +137,9 @@ ve nasıl korunduğunu anlatır.
   fotoğraf yoktur ve son kullanımdan yaklaşık 40 gün sonra kendiliğinden
   silinir. Yapay zekâyı amacı dışında kullanan bir hesabın yapay zekâ
   özellikleri kapatılabilir; bu durumda tarihi ve kısa nedeni kaydedilir.
+  Bu doğrulamanın yapılamadığı telefonlarda (ör. iPhone) yapay zekâ yalnızca
+  TepeKod'un izin verdiği hesaplarda açılır; iznin tarihi ve kısa nedeni de
+  hesap kimliğiyle kaydedilir.
 - **Akıllı saat:** TAZEKA saat uygulamasını (Wear OS) kullanıyorsanız mutfak
   özeti, alınacaklar listeniz, süresi geçen ürünler, hazır yemekler, notlar,
   bugünün yemek planı ve görevleriniz telefonunuzdan doğrudan saatinize
