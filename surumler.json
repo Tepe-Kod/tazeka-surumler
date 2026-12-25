@@ -1,5 +1,11 @@
 [
   {
+    "code": 516809,
+    "name": "26.12.2026 00:29",
+    "notes": "Özel dönemlerde ana sayfadaki üst kart süslenir: kar birikir, yılbaşı ışıkları yanar, karakter şapkasını takar. Karta dokunun, kar topu dağılsın ya da çan çalsın. Tema ekranındaki \"Dönemsel efektler\"den kapatılır. Yemek adları büyük harfle başlar; levrek, çipura, palamut gibi balıklar artık tanınır.",
+    "notes_en": "At special times of year the card at the top of the home screen is decorated: snow piles up, New Year lights glow and the character puts on a hat. Tap the card to burst a snowball or ring a bell. Turn it off under \"Seasonal effects\" on the Theme screen. Dish names now start with a capital letter, and fish such as sea bass, sea bream and bonito are recognised."
+  },
+  {
     "code": 514594,
     "name": "24.12.2026 11:34",
     "notes": "Asistan Taze geldi: ana sayfanın üstündeki karaktere dokunun, yazın ya da söyleyin. \"2 yumurta ekle\", \"Ekmek bitti\" gibi işleri yapar; \"Süt var mı?\", \"Ne bozulacak?\" gibi soruları yapay zekâ hakkı harcamadan cevaplar. Bilemediği soruyu isterseniz yapay zekâya sorar (soru başına 1 hak). Sesle sorarsanız sesle cevap verir. Yemek Öner'de tarifi menüye eklemeden inceleyebilirsiniz. Yılbaşı ve bayram gibi dönemlerde özel efektler görebilirsiniz; Tema ekranından kapatılır.",
@@ -172,11 +178,5 @@
     "name": "06.12.2026 13:03",
     "notes": "Görevi seçtiğin kişilere ver: 🏃 İlk yapan alır ya da 🤝 Hep birlikte (kabul eden herkes tam puan). ✅ Bugün yapılanlar: o gün kimin hangi görevi yaptığını ve puanını herkes görür.",
     "notes_en": "Give a task to chosen people: 🏃 First to do it or 🤝 All together (everyone who accepts gets full points). ✅ Done today: everyone sees who did which task and their points."
-  },
-  {
-    "code": 488666,
-    "name": "06.12.2026 11:26",
-    "notes": "Güncelleme düzeltmesi: dosya bozuk inerse uygulama baştan indirir; Baştan indir ve Tarayıcıda indir düğmeleri.",
-    "notes_en": "Update fix: if the download is damaged the app downloads again; Download again and Download in browser buttons."
   }
 ]
