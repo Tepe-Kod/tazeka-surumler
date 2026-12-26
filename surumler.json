@@ -1,5 +1,11 @@
 [
   {
+    "code": 518004,
+    "name": "26.12.2026 20:24",
+    "notes": "Kar yağarken düğmelerin üstünde kar birikir. Parmağınızla sağa sola süpürüp kartopu yapın, topu taşıyın ya da fırlatın; üç topla kardan adam kurun. Kardan adam ertesi güne kadar durur, yalnızca sizin telefonunuzda görünür.",
+    "notes_en": "When it snows, snow piles up on the buttons. Sweep it left and right with your finger to make a snowball, carry it or throw it, and stack three to build a snowman. The snowman stays until the next day and only appears on your phone."
+  },
+  {
     "code": 516809,
     "name": "26.12.2026 00:29",
     "notes": "Özel dönemlerde ana sayfadaki üst kart süslenir: kar birikir, yılbaşı ışıkları yanar, karakter şapkasını takar. Karta dokunun, kar topu dağılsın ya da çan çalsın. Tema ekranındaki \"Dönemsel efektler\"den kapatılır. Yemek adları büyük harfle başlar; levrek, çipura, palamut gibi balıklar artık tanınır.",
@@ -172,11 +178,5 @@
     "name": "11.12.2026 22:44",
     "notes": "Ses efektleri: alışverişte kasa sesi, puanda para, yıldızda fanfar, görev onayında başarı melodisi, çöpe atınca buruşturma. Ayarlar → Ses ve titreşim. Yeni animasyonlar: açılış, boş ekranlar, alındı parıltısı, onay tiki, dönen yıldız.",
     "notes_en": "Sound effects: cash register when shopping, coins for points, fanfare for stars, success tune on task approval, crumple when throwing away. Settings → Sound & vibration. New animations: splash, empty screens, bought sparkle, check mark, spinning star."
-  },
-  {
-    "code": 488763,
-    "name": "06.12.2026 13:03",
-    "notes": "Görevi seçtiğin kişilere ver: 🏃 İlk yapan alır ya da 🤝 Hep birlikte (kabul eden herkes tam puan). ✅ Bugün yapılanlar: o gün kimin hangi görevi yaptığını ve puanını herkes görür.",
-    "notes_en": "Give a task to chosen people: 🏃 First to do it or 🤝 All together (everyone who accepts gets full points). ✅ Done today: everyone sees who did which task and their points."
   }
 ]
