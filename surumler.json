@@ -1,5 +1,11 @@
 [
   {
+    "code": 520375,
+    "name": "28.12.2026 11:55",
+    "notes": "Menüye yemek eklemek kolaylaştı: yemeklere art arda dokunup ekleyin, yeniden dokununca çıkar. Ana sayfada yemeğe dokununca o öğün açılır; gün ve öğün pencerenin üstünden değişir. Sık yaptığınız yemekler hazır gelir. Tarif ayrı düğmede, kayıtlı değilse önce sorar. Tariften menüye eklenen yemek yazılı olanları silmez. Koyu temada kalori yazıları okunur oldu.",
+    "notes_en": "Adding dishes to the menu is easier: tap dishes one after another to add them, tap again to remove. Tapping a dish on the home page opens that meal; change the day and the meal at the top of the window. Dishes you often make are ready to pick. The recipe has its own button and asks first if none is saved. Adding a dish from a recipe no longer replaces what is already planned. Calorie labels are now readable in the dark theme."
+  },
+  {
     "code": 518004,
     "name": "26.12.2026 20:24",
     "notes": "Kar yağarken düğmelerin üstünde kar birikir. Parmağınızla sağa sola süpürüp kartopu yapın, topu taşıyın ya da fırlatın; üç topla kardan adam kurun. Kardan adam ertesi güne kadar durur, yalnızca sizin telefonunuzda görünür.",
@@ -172,11 +178,5 @@
     "name": "11.12.2026 23:39",
     "notes": "Temalar: Ayarlar → 🎨 Tema. 12 tema (sade, eğlenceli, çocuklar için Dinozor ve Uzay), açık/koyu seçimi. Menüler renkli simgeli kartlar, Ayarlar gruplu; düğmeler basınca küçülür.",
     "notes_en": "Themes: Settings → 🎨 Theme. 12 themes (simple, fun, Dino and Space for kids), light/dark choice. Menus as cards with colourful icons, grouped Settings; buttons shrink when pressed."
-  },
-  {
-    "code": 496544,
-    "name": "11.12.2026 22:44",
-    "notes": "Ses efektleri: alışverişte kasa sesi, puanda para, yıldızda fanfar, görev onayında başarı melodisi, çöpe atınca buruşturma. Ayarlar → Ses ve titreşim. Yeni animasyonlar: açılış, boş ekranlar, alındı parıltısı, onay tiki, dönen yıldız.",
-    "notes_en": "Sound effects: cash register when shopping, coins for points, fanfare for stars, success tune on task approval, crumple when throwing away. Settings → Sound & vibration. New animations: splash, empty screens, bought sparkle, check mark, spinning star."
   }
 ]
