@@ -1,5 +1,11 @@
 [
   {
+    "code": 521704,
+    "name": "29.12.2026 10:04",
+    "notes": "Yemek Öner: istediğiniz malzeme evde olmasa da yemek önerilir. Tarif gelmezse boş bir kart çıkmaz, yapay zekâ hakkınız da düşmez.",
+    "notes_en": "Meal ideas: you get suggestions even when the ingredient you ask for isn't at home. If no recipe comes back, you no longer see an empty card and no AI credit is used."
+  },
+  {
     "code": 520375,
     "name": "28.12.2026 11:55",
     "notes": "Menüye yemek eklemek kolaylaştı: yemeklere art arda dokunup ekleyin, yeniden dokununca çıkar. Ana sayfada yemeğe dokununca o öğün açılır; gün ve öğün pencerenin üstünden değişir. Sık yaptığınız yemekler hazır gelir. Tarif ayrı düğmede, kayıtlı değilse önce sorar. Tariften menüye eklenen yemek yazılı olanları silmez. Koyu temada kalori yazıları okunur oldu.",
@@ -172,11 +178,5 @@
     "name": "12.12.2026 00:11",
     "notes": "Gün sonu: tarihi geçen ama bozulmayan ürüne \"✅ Hâlâ iyi\" deyip tarihini +1/2/3/7 gün uzatabilirsiniz (et, süt ürünü ve pişmiş yemekte en fazla 1 gün). Dolabım'da da \"Hâlâ iyi, tarihi uzat\" düğmesi var.",
     "notes_en": "Day end: for food past its date that is still fine, choose \"✅ Still good\" and extend the date by 1/2/3/7 days (at most 1 day for meat, dairy and cooked food). Also available in My Pantry as \"Still good, extend date\"."
-  },
-  {
-    "code": 496599,
-    "name": "11.12.2026 23:39",
-    "notes": "Temalar: Ayarlar → 🎨 Tema. 12 tema (sade, eğlenceli, çocuklar için Dinozor ve Uzay), açık/koyu seçimi. Menüler renkli simgeli kartlar, Ayarlar gruplu; düğmeler basınca küçülür.",
-    "notes_en": "Themes: Settings → 🎨 Theme. 12 themes (simple, fun, Dino and Space for kids), light/dark choice. Menus as cards with colourful icons, grouped Settings; buttons shrink when pressed."
   }
 ]
